@@ -7,591 +7,881 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pasugarram — Freshly Yours, Farm-to-Table</title>
     <meta name="description"
-        content="Pasugarram provides fresh organic groceries, dairy, vegetables, fruits, and cold-pressed juices straight from local partner farms to your doorstep.">
+        content="Pasugarram provides fresh organic groceries, dairy, vegetables, fruits, raw honey, and cold-pressed juices straight from local partner farms to your doorstep.">
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
+
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body class="app-body">
-    <!-- Main App Container Layout -->
-    <div class="app-layout">
+<body class="landing-body">
 
-        <!-- Left Sidebar Navigation -->
-        <aside class="app-sidebar" id="appSidebar">
-            <div class="sidebar-header">
-                <a href="index.html" class="brand-logo">
-                    <h1 class="brand-title">Pasugarram</h1>
-                    <span class="brand-tagline">Freshly Yours, Farm-to-Table</span>
-                </a>
-                <button class="mobile-sidebar-close" id="sidebarCloseBtn" aria-label="Close Sidebar">
-                    <i class="fa-solid fa-xmark"></i>
-                </button>
-            </div>
+    <!-- Top Navigation Bar -->
+    <header class="site-header" id="siteHeader">
+        <div class="site-container header-inner">
 
-            <!-- Navigation Links -->
-            <nav class="sidebar-nav">
-                <ul class="nav-menu">
-                    <li class="nav-item">
-                        <a href="index.html" class="nav-link active">
-                            <i class="fa-solid fa-house-chimney nav-icon"></i>
-                            <span class="nav-text">Home</span>
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="#categories-section" class="nav-link" id="navCategories">
-                            <i class="fa-solid fa-shapes nav-icon"></i>
-                            <span class="nav-text">Categories</span>
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="#products-section" class="nav-link" id="navProducts">
-                            <i class="fa-solid fa-box-archive nav-icon"></i>
-                            <span class="nav-text">Products</span>
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="#hero-banner" class="nav-link" id="navOffers">
-                            <i class="fa-solid fa-tags nav-icon"></i>
-                            <span class="nav-text">Offers</span>
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="cart.html" class="nav-link" id="navOrders">
-                            <i class="fa-solid fa-receipt nav-icon"></i>
-                            <span class="nav-text">Orders</span>
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="profile.html" class="nav-link" id="navAccount">
-                            <i class="fa-regular fa-user nav-icon"></i>
-                            <span class="nav-text">Account</span>
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="faq.html" class="nav-link" id="navHelp">
-                            <i class="fa-regular fa-circle-question nav-icon"></i>
-                            <span class="nav-text">Help & Support</span>
-                        </a>
-                    </li>
-                </ul>
+            <!-- Brand Script Logo -->
+            <a href="index.html" class="site-brand" aria-label="Pasugarram Home">
+                <span class="site-brand-word">Pasugarram</span>
+                <svg class="site-brand-leaf" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                        d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8z" />
+                </svg>
+            </a>
+
+            <!-- Center Navigation Links -->
+            <nav class="primary-nav" aria-label="Main Navigation">
+                <a href="index.html" class="primary-nav-link active">Home</a>
+                <a href="#about-section" class="primary-nav-link">About</a>
+                <a href="#categories-section" class="primary-nav-link">Categories</a>
+                <a href="#products-section" class="primary-nav-link">Products</a>
+                <a href="#farmers-section" class="primary-nav-link">Farmers</a>
+                <a href="faq.html" class="primary-nav-link">FAQ</a>
             </nav>
 
-            <!-- Sidebar Promo Card -->
-            <div class="sidebar-promo-card">
-                <div class="promo-content">
-                    <span class="promo-label">Get Up To</span>
-                    <h3 class="promo-discount">20% OFF</h3>
-                    <p class="promo-sub">Your First Order</p>
-                    <a href="#products-section" class="btn-promo-gold">Shop Now</a>
-                </div>
-                <div class="promo-image-wrapper">
-                    <img src="./images/hero_main.jpg" alt="Organic produce promo" class="promo-thumb-img"
-                        onerror="this.src='./images/adv1.jpg'">
-                </div>
-            </div>
-        </aside>
+            <!-- Right Header Controls -->
+            <div class="site-header-actions">
+                <button class="header-location-pill" id="locationSelector" type="button"
+                    title="Change delivery location">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span id="currentLocationText">Chennai, 600001</span>
+                    <i class="fa-solid fa-chevron-down" style="font-size: 9px; opacity: 0.7;"></i>
+                </button>
 
-        <!-- Sidebar Backdrop for Mobile -->
-        <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+                <button class="nav-icon-circle" id="headerCartBtn" type="button" aria-label="Open shopping cart"
+                    title="Your Fresh Basket">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="nav-badge" id="cartCountBadge">3</span>
+                </button>
 
-        <!-- Main Content Area -->
-        <main class="main-content">
+                <a href="profile.html" class="nav-icon-circle" aria-label="User Account" title="My Account">
+                    <i class="fa-regular fa-user"></i>
+                </a>
 
-            <!-- Top Search & Header Bar -->
-            <header class="top-header-bar">
-                <div class="mobile-toggle-btn" id="mobileMenuToggle" aria-label="Open Navigation">
+                <a href="#products-section" class="btn-primary-pill header-cta-btn">Shop Now</a>
+
+                <a href="login.html" class="btn-primary-pill header-cta-btn">Sign In / Sign Up</a>
+
+                <button class="mobile-menu-trigger" id="mobileMenuToggle" type="button" aria-label="Open Menu">
                     <i class="fa-solid fa-bars"></i>
-                </div>
+                </button>
+            </div>
+        </div>
+    </header>
 
-                <!-- Search Input Field -->
-                <div class="search-bar-wrapper">
-                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
-                    <input type="text" id="globalSearchInput" class="search-input"
-                        placeholder="Search fresh groceries & dairy..." autocomplete="off">
-                    <button class="search-clear-btn" id="searchClearBtn" style="display: none;"
-                        aria-label="Clear Search">
-                        <i class="fa-solid fa-xmark"></i>
-                    </button>
-                </div>
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-backdrop" id="sidebarBackdrop"></div>
+    <aside class="mobile-nav-drawer" id="appSidebar" aria-label="Mobile Navigation">
+        <div class="mobile-drawer-top">
+            <a href="index.html" class="site-brand">
+                <span class="site-brand-word" style="font-size: 28px;">Pasugarram</span>
+                <svg class="site-brand-leaf" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                        d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8z" />
+                </svg>
+            </a>
+            <button class="mobile-drawer-close" id="sidebarCloseBtn" type="button" aria-label="Close Menu">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
 
-                <!-- Right Header Actions -->
-                <div class="header-actions">
+        <ul class="mobile-drawer-links">
+            <li><a href="index.html" class="active"><i class="fa-solid fa-house"></i> Home</a></li>
+            <li><a href="#about-section"><i class="fa-solid fa-leaf"></i> About Us</a></li>
+            <li><a href="#categories-section"><i class="fa-solid fa-shapes"></i> Categories</a></li>
+            <li><a href="#products-section"><i class="fa-solid fa-basket-shopping"></i> Products</a></li>
+            <li><a href="#farmers-section"><i class="fa-solid fa-seedling"></i> Our Farmers</a></li>
+            <li><a href="cart.html"><i class="fa-solid fa-receipt"></i> Orders & Cart</a></li>
+            <li><a href="profile.html"><i class="fa-regular fa-user"></i> My Account</a></li>
+            <li><a href="faq.html"><i class="fa-regular fa-circle-question"></i> Help & FAQ</a></li>
+        </ul>
 
-                    <!-- Location Selector -->
-                    <div class="location-badge" id="locationSelector" title="Change delivery location">
-                        <i class="fa-solid fa-location-dot location-pin"></i>
-                        <div class="location-text">
-                            <span class="location-label">Deliver to</span>
-                            <span class="location-city" id="currentLocationText">Chennai, 600001</span>
-                        </div>
-                        <i class="fa-solid fa-chevron-down location-arrow"></i>
+        <div class="mobile-drawer-footer">
+            <a href="#products-section" class="btn-primary-pill" style="width: 100%;">Shop Fresh Harvest</a>
+            <a href="login.html" class="btn-outline-pill" style="width: 100%;">Sign In / Register</a>
+        </div>
+    </aside>
+
+    <!-- Main Editorial Landing Page -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero-editorial" id="hero-banner">
+            <div class="hero-organic-wave" aria-hidden="true"></div>
+
+            <div class="site-container hero-grid">
+                <!-- Left Copy Column -->
+                <div class="hero-copy-col">
+                    <span class="hero-kicker">
+                        <i class="fa-solid fa-seedling"></i>
+                        Freshly Yours, Farm-to-Table
+                    </span>
+
+                    <h1 class="hero-serif-heading">
+                        Fresh Harvest For
+                        <span class="line-green">Healthy Living</span>
+                    </h1>
+
+                    <p class="hero-subtitle">
+                        Discover pure organic vegetables, native A2 cow milk, farm fruits, raw forest honey, and
+                        cold-pressed juices harvested before dawn and delivered directly from local partner farms to
+                        your doorstep.
+                    </p>
+
+                    <div class="hero-btn-row">
+                        <a href="#products-section" class="btn-primary-pill">
+                            Shop Now <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#categories-section" class="btn-outline-pill">View Categories</a>
                     </div>
 
-                    <!-- Notification Button -->
-                    <button class="header-icon-btn" id="notificationBtn" aria-label="Notifications"
-                        title="Notifications">
-                        <i class="fa-regular fa-bell"></i>
-                        <span class="badge-count badge-red">1</span>
-                    </button>
+                    <!-- Three Clean Feature Mini Cards -->
+                    <div class="hero-highlights-row">
+                        <div class="hero-mini-card">
+                            <span class="hero-mini-icon"><i class="fa-solid fa-truck-fast"></i></span>
+                            <div>
+                                <h3 class="hero-mini-title">Fast Delivery</h3>
+                                <p class="hero-mini-desc">6 AM harvest delivered fresh daily</p>
+                            </div>
+                        </div>
 
-                    <!-- Cart Button -->
-                    <button class="header-icon-btn" id="headerCartBtn" aria-label="View Shopping Cart"
-                        title="View Cart">
-                        <i class="fa-solid fa-cart-shopping"></i>
-                        <span class="badge-count badge-gold" id="cartCountBadge">3</span>
-                    </button>
+                        <div class="hero-mini-card">
+                            <span class="hero-mini-icon"><i class="fa-solid fa-leaf"></i></span>
+                            <div>
+                                <h3 class="hero-mini-title">100% Fresh</h3>
+                                <p class="hero-mini-desc">Certified organic, zero chemicals</p>
+                            </div>
+                        </div>
 
-                    <!-- Profile Avatar -->
-                    <a href="profile.html" class="user-avatar-btn" id="userProfileBtn" title="User Profile">
-                        <span class="avatar-initial">Kg</span>
+                        <div class="hero-mini-card">
+                            <span class="hero-mini-icon"><i class="fa-solid fa-shield-heart"></i></span>
+                            <div>
+                                <h3 class="hero-mini-title">Clean & Safe</h3>
+                                <p class="hero-mini-desc">Hygienic farm-direct packaging</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Circular Produce Showcase -->
+                <div class="hero-visual-col">
+                    <!-- Subtle botanical line-art inside green wave -->
+                    <svg class="hero-leaf-doodle" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 52C12 28 32 12 52 12C52 32 36 52 12 52Z" />
+                        <path d="M12 52L46 18" />
+                        <path d="M26 38L24 26" />
+                        <path d="M36 28L46 28" />
+                    </svg>
+
+                    <img src="./vegge/broccoli.png" alt="" class="hero-float-accent accent-broccoli" aria-hidden="true">
+
+                    <div class="hero-plate-frame">
+                        <img src="./images/cat_veg.jpg"
+                            alt="Fresh organic broccoli, leafy kale, and vine cherry tomatoes" class="hero-plate-img">
+                    </div>
+
+                    <img src="./vegge/red-pepper.png" alt="" class="hero-float-accent accent-pepper" aria-hidden="true">
+
+                    <div class="hero-offer-pill">
+                        <span class="hero-offer-icon"><i class="fa-solid fa-tag"></i></span>
+                        <div class="hero-offer-text">
+                            <strong>Up To 20% OFF</strong>
+                            <span>On your first order · FRESH20</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section (Asymmetric 2x2 Collage + Botanical Line Art) -->
+        <section class="about-editorial" id="about-section">
+            <div class="site-container about-grid">
+
+                <!-- Left Photo Collage -->
+                <div class="about-collage-wrap">
+                    <svg class="collage-botanical-tl" viewBox="0 0 120 120" fill="none" stroke="currentColor"
+                        stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M98 106C82 70 54 44 18 22" />
+                        <path d="M74 72C54 76 42 68 38 56C54 52 68 58 74 72Z" />
+                        <path d="M56 48C56 30 64 18 78 14C82 28 74 42 56 48Z" />
+                        <path d="M40 34C24 38 14 34 10 24C22 18 34 22 40 34Z" />
+                        <path d="M84 86C98 84 108 76 112 64C98 62 86 70 84 86Z" />
+                    </svg>
+
+                    <div class="about-collage-grid">
+                        <div class="collage-col">
+                            <div class="collage-img-card collage-tall">
+                                <img src="./images/farming.jpg"
+                                    alt="Smiling organic partner farmer harvesting fresh produce">
+                            </div>
+                            <div class="collage-img-card collage-short">
+                                <img src="./images/cat_fruits_eggs.jpg"
+                                    alt="Fresh organic fruits and farm-raised brown eggs">
+                            </div>
+                        </div>
+                        <div class="collage-col collage-col-offset">
+                            <div class="collage-img-card collage-short">
+                                <img src="./images/organic2.jpg" alt="Organic farm steward tending natural seedlings">
+                            </div>
+                            <div class="collage-img-card collage-tall">
+                                <img src="./images/cat_staples.jpg" alt="Organic pulses, grains, and heritage staples">
+                            </div>
+                        </div>
+                    </div>
+
+                    <svg class="collage-botanical-br" viewBox="0 0 120 120" fill="none" stroke="currentColor"
+                        stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M98 106C82 70 54 44 18 22" />
+                        <path d="M74 72C54 76 42 68 38 56C54 52 68 58 74 72Z" />
+                        <path d="M56 48C56 30 64 18 78 14C82 28 74 42 56 48Z" />
+                        <path d="M84 86C98 84 108 76 112 64C98 62 86 70 84 86Z" />
+                    </svg>
+                </div>
+
+                <!-- Right Story Column -->
+                <div class="about-copy-col">
+                    <span class="eyebrow-script">
+                        About us
+                        <svg class="leaf-flourish" viewBox="0 0 28 16" fill="none" stroke="currentColor"
+                            stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+                            <path d="M2 13C8 6 16 4 26 4" />
+                            <path d="M12 7C14 3 18 2 21 3" />
+                            <path d="M16 9C20 11 23 11 26 9" />
+                        </svg>
+                    </span>
+
+                    <h2 class="section-serif-title">We Are <span class="text-green">Pasugarram</span></h2>
+                    <p class="about-subtitle">Freshly Yours, Farm-to-Table</p>
+
+                    <p class="about-body-text">
+                        Founded in 2018, Pasugarram bridges ethical organic farmers across Tamil Nadu, Karnataka, and
+                        Kerala directly to urban households with zero intermediaries. Every basket is cultivated with
+                        natural compost and zero chemical pesticides.
+                    </p>
+                    <p class="about-body-text">
+                        From morning-milked native A2 cow dairy and heirloom vegetables to wild forest honey collected
+                        from the Nilgiri hills, we bring honest, nourishing food straight to your kitchen counter while
+                        ensuring fair livelihoods for local farming families.
+                    </p>
+
+                    <div class="about-stats-strip">
+                        <div class="about-stat">
+                            <strong>100%</strong>
+                            <span>Certified Organic</span>
+                        </div>
+                        <div class="about-stat">
+                            <strong>6 AM</strong>
+                            <span>Dawn Harvest Delivery</span>
+                        </div>
+                        <div class="about-stat">
+                            <strong>2018</strong>
+                            <span>Trusted Since</span>
+                        </div>
+                    </div>
+
+                    <div class="about-btn-row">
+                        <a href="about.html" class="btn-primary-pill">Read More</a>
+                        <a href="#farmers-section" class="btn-outline-pill">Our Farmers</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Green Highlight Strip (Service Promise Banner) -->
+        <section class="service-banner-section" aria-label="Our Promise">
+            <div class="site-container">
+                <div class="service-banner-card">
+                    <div class="service-item">
+                        <div class="service-icon-box">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </div>
+                        <div class="service-text">
+                            <h3>Easy Order</h3>
+                            <p>Browse organic produce and order your daily harvest basket in just a few clicks.</p>
+                        </div>
+                    </div>
+
+                    <div class="service-item">
+                        <div class="service-icon-box">
+                            <i class="fa-solid fa-truck-fast"></i>
+                        </div>
+                        <div class="service-text">
+                            <h3>Morning Delivery</h3>
+                            <p>Harvested before dawn and safely delivered to your doorstep across the city.</p>
+                        </div>
+                    </div>
+
+                    <div class="service-item">
+                        <div class="service-icon-box">
+                            <i class="fa-solid fa-seedling"></i>
+                        </div>
+                        <div class="service-text">
+                            <h3>Healthy Food</h3>
+                            <p>Pure A2 dairy, crisp greens, and chemical-free staples packed with nutrition.</p>
+                        </div>
+                    </div>
+
+                    <div class="service-banner-decor" aria-hidden="true">
+                        <img src="./images/c2.png" alt="" class="service-decor-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Showcase -->
+        <section class="categories-editorial" id="categories-section">
+            <div class="site-container">
+                <div class="categories-row-head">
+                    <div>
+                        <span class="eyebrow-script" style="font-size: 22px; margin-bottom: 4px;">
+                            Farm Aisles
+                        </span>
+                        <h2 class="section-serif-title" style="font-size: clamp(26px, 3vw, 34px);">Shop by Categories
+                        </h2>
+                    </div>
+                </div>
+
+                <div class="categories-cards-grid">
+                    <a href="vegetables.html" class="cat-tile-card" title="Browse Organic Vegetables">
+                        <div class="cat-tile-thumb thumb-contain">
+                            <img src="./images/c3.png" alt="Fresh Vegetables">
+                        </div>
+                        <h3 class="cat-tile-title">Fresh Vegetables</h3>
+                        <span class="cat-tile-sub">Your First Choice</span>
+                    </a>
+
+                    <a href="milkproducts.html" class="cat-tile-card" title="Browse A2 Dairy Products">
+                        <div class="cat-tile-thumb">
+                            <img src="./milk/milk.jpg" alt="Farm-Fresh Dairy">
+                        </div>
+                        <h3 class="cat-tile-title">Farm-Fresh Dairy</h3>
+                        <span class="cat-tile-sub">A2 Cow Milk & More</span>
+                    </a>
+
+                    <a href="fruits.html" class="cat-tile-card" title="Browse Farm Fruits">
+                        <div class="cat-tile-thumb">
+                            <img src="./images/cat_fruits_eggs.jpg" alt="Fruits, Eggs & Poultry">
+                        </div>
+                        <h3 class="cat-tile-title">Fruits & Eggs</h3>
+                        <span class="cat-tile-sub">Farm Natural Picks</span>
+                    </a>
+
+                    <a href="honey.html" class="cat-tile-card" title="Browse Raw Honey">
+                        <div class="cat-tile-thumb">
+                            <img src="./honey/wildflower.jpg" alt="Raw Forest Honey">
+                        </div>
+                        <h3 class="cat-tile-title">Raw Forest Honey</h3>
+                        <span class="cat-tile-sub">Pure Wild Honey</span>
+                    </a>
+
+                    <a href="spice.html" class="cat-tile-card" title="Browse Organic Spices">
+                        <div class="cat-tile-thumb thumb-contain">
+                            <img src="./images/spices.png" alt="Staples & Spices">
+                        </div>
+                        <h3 class="cat-tile-title">Staples & Spices</h3>
+                        <span class="cat-tile-sub">Organic Pulses & Herbs</span>
+                    </a>
+
+                    <a href="freshjuice.html" class="cat-tile-card" title="Browse Cold-Pressed Juices">
+                        <div class="cat-tile-thumb thumb-contain">
+                            <img src="./images/juice.png" alt="Cold-Pressed Juices">
+                        </div>
+                        <h3 class="cat-tile-title">Beverages</h3>
+                        <span class="cat-tile-sub">Cold-Pressed Juices</span>
                     </a>
                 </div>
-            </header>
-
-            <!-- Scrollable Content View -->
-            <div class="content-scrollable">
-
-                <!-- Hero Promo Banner Carousel -->
-                <section class="hero-carousel-section" id="hero-banner">
-                    <div class="hero-banner-slider">
-
-                        <!-- Slide 1 -->
-                        <div class="hero-slide active" id="slide1">
-                            <div class="hero-slide-bg" style="background-image: url('./images/hero_main.jpg');"></div>
-                            <div class="hero-slide-overlay"></div>
-                            <div class="hero-slide-content">
-                                <span class="hero-tag">DAILY HARVEST FRESH:</span>
-                                <h2 class="hero-heading">Get Up To <span class="text-gold">20% OFF</span><br>Your First
-                                    Order</h2>
-                                <a href="#products-section" class="btn-shop-gold">Shop Now</a>
-                            </div>
-                        </div>
-
-                        <!-- Slide 2 -->
-                        <div class="hero-slide" id="slide2">
-                            <div class="hero-slide-bg" style="background-image: url('./images/adv2.jpg');"></div>
-                            <div class="hero-slide-overlay"></div>
-                            <div class="hero-slide-content">
-                                <span class="hero-tag">FARM DIRECT TO HOME:</span>
-                                <h2 class="hero-heading">100% Pure <span class="text-gold">A2 Dairy</span><br>& Farm
-                                    Eggs</h2>
-                                <a href="#products-section" class="btn-shop-gold"
-                                    onclick="filterByCategory('milk')">Explore Dairy</a>
-                            </div>
-                        </div>
-
-                        <!-- Slide 3 -->
-                        <div class="hero-slide" id="slide3">
-                            <div class="hero-slide-bg" style="background-image: url('./images/adv3.jpg');"></div>
-                            <div class="hero-slide-overlay"></div>
-                            <div class="hero-slide-content">
-                                <span class="hero-tag">HARVESTED EVERY MORNING:</span>
-                                <h2 class="hero-heading">Crisp Green <span class="text-gold">Organic
-                                        Veggies</span><br>Zero Chemicals</h2>
-                                <a href="#products-section" class="btn-shop-gold"
-                                    onclick="filterByCategory('vegetables')">Shop Veggies</a>
-                            </div>
-                        </div>
-
-                    </div>
-
-                    <!-- Slide Dots Indicator -->
-                    <div class="carousel-dots-container">
-                        <button class="carousel-dot active" data-slide="0" aria-label="Slide 1"></button>
-                        <button class="carousel-dot" data-slide="1" aria-label="Slide 2"></button>
-                        <button class="carousel-dot" data-slide="2" aria-label="Slide 3"></button>
-                    </div>
-                </section>
-
-                <!-- Categories Section -->
-                <section class="catalog-section" id="categories-section">
-                    <div class="section-header-row">
-                        <h2 class="section-heading">Categories</h2>
-                        <a href="vegetables.html" class="view-all-link" id="viewAllCategoriesBtn">View All</a>
-                    </div>
-
-                    <div class="categories-cards-track" id="categoriesTrack">
-
-                        <!-- Category 1: Vegetables -->
-                        <a href="vegetables.html" class="category-card active" data-cat="vegetables" title="Browse Organic Vegetables">
-                            <div class="category-img-box">
-                                <img src="./images/cat_veg.jpg" alt="Fresh Vegetables"
-                                    onerror="this.src='./images/c3.png'">
-                            </div>
-                            <div class="category-info">
-                                <h3 class="category-name">Fresh Vegetables</h3>
-                                <span class="category-sub">Your First Choice</span>
-                            </div>
-                        </a>
-
-                        <!-- Category 2: Dairy -->
-                        <a href="milkproducts.html" class="category-card" data-cat="milk" title="Browse A2 Dairy Products">
-                            <div class="category-img-box">
-                                <img src="./images/cat_dairy.jpg" alt="Farm-Fresh Dairy"
-                                    onerror="this.src='./images/milk-dairy.png'">
-                            </div>
-                            <div class="category-info">
-                                <h3 class="category-name">Farm-Fresh Dairy</h3>
-                                <span class="category-sub">A2 Cow Milk & More</span>
-                            </div>
-                        </a>
-
-                        <!-- Category 3: Fruits & Poultry -->
-                        <a href="fruits.html" class="category-card" data-cat="fruits" title="Browse Farm Fruits">
-                            <div class="category-img-box">
-                                <img src="./images/cat_fruits_eggs.jpg" alt="Fruits, Eggs & Poultry"
-                                    onerror="this.src='./images/c2.png'">
-                            </div>
-                            <div class="category-info">
-                                <h3 class="category-name">Fruits, Eggs & Poultry</h3>
-                                <span class="category-sub">Farm Natural Picks</span>
-                            </div>
-                        </a>
-
-                        <!-- Category 4: Raw Honey -->
-                        <a href="honey.html" class="category-card" data-cat="honey" title="Browse Raw Honey">
-                            <div class="category-img-box">
-                                <img src="./images/cat_bakery.jpg" alt="Raw Honey & Breads"
-                                    onerror="this.src='./images/Bee-Honey-PNG-Photos.png'">
-                            </div>
-                            <div class="category-info">
-                                <h3 class="category-name">Raw Forest Honey</h3>
-                                <span class="category-sub">Pure Wild Honey</span>
-                            </div>
-                        </a>
-
-                        <!-- Category 5: Staples & Spices -->
-                        <a href="spice.html" class="category-card" data-cat="spices" title="Browse Organic Spices">
-                            <div class="category-img-box">
-                                <img src="./images/cat_staples.jpg" alt="Staples & Spices"
-                                    onerror="this.src='./images/spices.png'">
-                            </div>
-                            <div class="category-info">
-                                <h3 class="category-name">Staples & Spices</h3>
-                                <span class="category-sub">Organic Pulses & Herbs</span>
-                            </div>
-                        </a>
-
-                        <!-- Category 6: Beverages -->
-                        <a href="freshjuice.html" class="category-card" data-cat="juice" title="Browse Cold-Pressed Juices">
-                            <div class="category-img-box">
-                                <img src="./images/cat_beverages.png" alt="Beverages"
-                                    onerror="this.src='./images/juice.png'">
-                            </div>
-                            <div class="category-info">
-                                <h3 class="category-name">Beverages</h3>
-                                <span class="category-sub">Cold-Pressed Juices</span>
-                            </div>
-                        </a>
-
-                    </div>
-                </section>
-
-                <!-- Products Section -->
-                <section class="catalog-section" id="products-section">
-                    <div class="section-header-row">
-                        <div class="header-left">
-                            <h2 class="section-heading">Products</h2>
-                            <span class="active-filter-badge" id="activeFilterBadge" style="display: none;">All
-                                Categories</span>
-                        </div>
-                        <div class="products-filter-tabs">
-                            <button class="filter-tab active" data-filter="all">All</button>
-                            <button class="filter-tab" data-filter="vegetables">Vegetables</button>
-                            <button class="filter-tab" data-filter="milk">Dairy</button>
-                            <button class="filter-tab" data-filter="fruits">Fruits</button>
-                            <button class="filter-tab" data-filter="honey">Honey</button>
-                            <button class="filter-tab" data-filter="juice">Juices</button>
-                        </div>
-                    </div>
-
-                    <!-- Products Grid -->
-                    <div class="products-grid-container" id="productsGridContainer">
-
-                        <!-- Product Card 1: A2 Milk -->
-                        <div class="product-item-card" data-product-id="m_a2" data-category="milk">
-                            <div class="product-thumb-wrapper">
-                                <img src="./images/cat_dairy.jpg" alt="A2 Organic Cow Milk" class="product-img"
-                                    onerror="this.src='./milk/milk.jpg'">
-                                <div class="product-rating-pill">
-                                    <i class="fa-solid fa-star star-icon"></i>
-                                    <span class="rating-val">4.9</span>
-                                </div>
-                            </div>
-                            <div class="product-details">
-                                <h4 class="product-title">A2 Organic Cow Milk</h4>
-                                <span class="product-unit">1L</span>
-                                <div class="product-footer-row">
-                                    <div class="product-price">
-                                        <span class="currency">₹</span>85
-                                    </div>
-                                    <button class="add-cart-btn"
-                                        onclick="addToCartItem('m_a2', 'A2 Organic Cow Milk', 85, '1L', './images/cat_dairy.jpg')"
-                                        aria-label="Add to cart">
-                                        <i class="fa-solid fa-cart-shopping"></i>
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Product Card 2: English Spinach -->
-                        <div class="product-item-card" data-product-id="v_spinach" data-category="vegetables">
-                            <div class="product-thumb-wrapper">
-                                <img src="./vegge/salad-leaf.png" alt="Fresh English Spinach" class="product-img"
-                                    onerror="this.src='./images/cat_veg.jpg'">
-                                <div class="product-rating-pill">
-                                    <i class="fa-solid fa-star star-icon"></i>
-                                    <span class="rating-val">4.9</span>
-                                </div>
-                            </div>
-                            <div class="product-details">
-                                <h4 class="product-title">Fresh English Spinach</h4>
-                                <span class="product-unit">200g</span>
-                                <div class="product-footer-row">
-                                    <div class="product-price">
-                                        <span class="currency">₹</span>45
-                                    </div>
-                                    <button class="add-cart-btn"
-                                        onclick="addToCartItem('v_spinach', 'Fresh English Spinach', 45, '200g', './vegge/salad-leaf.png')"
-                                        aria-label="Add to cart">
-                                        <i class="fa-solid fa-cart-shopping"></i>
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Product Card 3: Organic Eggs -->
-                        <div class="product-item-card" data-product-id="f_eggs" data-category="fruits">
-                            <div class="product-thumb-wrapper">
-                                <img src="./images/cat_fruits_eggs.jpg" alt="Farm-Fresh Organic Eggs"
-                                    class="product-img" onerror="this.src='./images/adv1.jpg'">
-                                <div class="product-rating-pill">
-                                    <i class="fa-solid fa-star star-icon"></i>
-                                    <span class="rating-val">4.8</span>
-                                </div>
-                            </div>
-                            <div class="product-details">
-                                <h4 class="product-title">Farm-Fresh Organic Eggs</h4>
-                                <span class="product-unit">6 Pack</span>
-                                <div class="product-footer-row">
-                                    <div class="product-price">
-                                        <span class="currency">₹</span>110
-                                    </div>
-                                    <button class="add-cart-btn"
-                                        onclick="addToCartItem('f_eggs', 'Farm-Fresh Organic Eggs', 110, '6 Pack', './images/cat_fruits_eggs.jpg')"
-                                        aria-label="Add to cart">
-                                        <i class="fa-solid fa-cart-shopping"></i>
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Product Card 4: Farm Fresh Tomatoes -->
-                        <div class="product-item-card" data-product-id="v_tomato" data-category="vegetables">
-                            <div class="product-thumb-wrapper">
-                                <img src="./vegge/vegetable.png" alt="Farm Fresh Tomatoes" class="product-img"
-                                    onerror="this.src='./images/c3.png'">
-                                <div class="product-rating-pill">
-                                    <i class="fa-solid fa-star star-icon"></i>
-                                    <span class="rating-val">4.7</span>
-                                </div>
-                            </div>
-                            <div class="product-details">
-                                <h4 class="product-title">Farm Fresh Tomatoes</h4>
-                                <span class="product-unit">500g</span>
-                                <div class="product-footer-row">
-                                    <div class="product-price">
-                                        <span class="currency">₹</span>30
-                                    </div>
-                                    <button class="add-cart-btn"
-                                        onclick="addToCartItem('v_tomato', 'Farm Fresh Tomatoes', 30, '500g', './vegge/vegetable.png')"
-                                        aria-label="Add to cart">
-                                        <i class="fa-solid fa-cart-shopping"></i>
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Product Card 5: Organic Bananas -->
-                        <div class="product-item-card" data-product-id="f_banana" data-category="fruits">
-                            <div class="product-thumb-wrapper">
-                                <img src="./fruits/banana.png" alt="Organic Bananas" class="product-img"
-                                    onerror="this.src='./images/c2.png'">
-                                <div class="product-rating-pill">
-                                    <i class="fa-solid fa-star star-icon"></i>
-                                    <span class="rating-val">4.8</span>
-                                </div>
-                            </div>
-                            <div class="product-details">
-                                <h4 class="product-title">Organic Bananas</h4>
-                                <span class="product-unit">1 Bunch</span>
-                                <div class="product-footer-row">
-                                    <div class="product-price">
-                                        <span class="currency">₹</span>40
-                                    </div>
-                                    <button class="add-cart-btn"
-                                        onclick="addToCartItem('f_banana', 'Organic Bananas', 40, '1 Bunch', './fruits/banana.png')"
-                                        aria-label="Add to cart">
-                                        <i class="fa-solid fa-cart-shopping"></i>
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Product Card 6: Wild Mountain Honey -->
-                        <div class="product-item-card" data-product-id="h_wild" data-category="honey">
-                            <div class="product-thumb-wrapper">
-                                <img src="./images/Bee-Honey-PNG-Photos.png" alt="Wild Mountain Honey"
-                                    class="product-img" onerror="this.src='./honey/wild.jpg'">
-                                <div class="product-rating-pill">
-                                    <i class="fa-solid fa-star star-icon"></i>
-                                    <span class="rating-val">4.9</span>
-                                </div>
-                            </div>
-                            <div class="product-details">
-                                <h4 class="product-title">Wild Forest Raw Honey</h4>
-                                <span class="product-unit">500g</span>
-                                <div class="product-footer-row">
-                                    <div class="product-price">
-                                        <span class="currency">₹</span>420
-                                    </div>
-                                    <button class="add-cart-btn"
-                                        onclick="addToCartItem('h_wild', 'Wild Forest Raw Honey', 420, '500g', './images/Bee-Honey-PNG-Photos.png')"
-                                        aria-label="Add to cart">
-                                        <i class="fa-solid fa-cart-shopping"></i>
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Product Card 7: Cold-Pressed Orange Juice -->
-                        <div class="product-item-card" data-product-id="j_orange" data-category="juice">
-                            <div class="product-thumb-wrapper">
-                                <img src="./images/juice.png" alt="Fresh Cold-Pressed Orange Juice" class="product-img"
-                                    onerror="this.src='./freash juice/Orange_Juice.jpg'">
-                                <div class="product-rating-pill">
-                                    <i class="fa-solid fa-star star-icon"></i>
-                                    <span class="rating-val">4.8</span>
-                                </div>
-                            </div>
-                            <div class="product-details">
-                                <h4 class="product-title">Cold-Pressed Orange Juice</h4>
-                                <span class="product-unit">500ml</span>
-                                <div class="product-footer-row">
-                                    <div class="product-price">
-                                        <span class="currency">₹</span>60
-                                    </div>
-                                    <button class="add-cart-btn"
-                                        onclick="addToCartItem('j_orange', 'Cold-Pressed Orange Juice', 60, '500ml', './images/juice.png')"
-                                        aria-label="Add to cart">
-                                        <i class="fa-solid fa-cart-shopping"></i>
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Product Card 8: Organic Broccoli -->
-                        <div class="product-item-card" data-product-id="v_broccoli" data-category="vegetables">
-                            <div class="product-thumb-wrapper">
-                                <img src="./vegge/broccoli.png" alt="Organic Broccoli" class="product-img"
-                                    onerror="this.src='./images/cat_veg.jpg'">
-                                <div class="product-rating-pill">
-                                    <i class="fa-solid fa-star star-icon"></i>
-                                    <span class="rating-val">4.7</span>
-                                </div>
-                            </div>
-                            <div class="product-details">
-                                <h4 class="product-title">Fresh Farm Broccoli</h4>
-                                <span class="product-unit">500g</span>
-                                <div class="product-footer-row">
-                                    <div class="product-price">
-                                        <span class="currency">₹</span>80
-                                    </div>
-                                    <button class="add-cart-btn"
-                                        onclick="addToCartItem('v_broccoli', 'Fresh Farm Broccoli', 80, '500g', './vegge/broccoli.png')"
-                                        aria-label="Add to cart">
-                                        <i class="fa-solid fa-cart-shopping"></i>
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
-
-                    </div>
-                </section>
-
-                <!-- Footer Section -->
-                <footer class="app-footer">
-                    <div class="footer-grid">
-                        <div class="footer-brand-col">
-                            <h2 class="footer-brand-title">Pasugarram</h2>
-                            <p class="footer-desc">Freshly Yours, Farm-to-Table. Premium organic produce, A2 dairy, and
-                                natural goodness delivered daily to your home.</p>
-                            <div class="footer-social-icons">
-                                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-                                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                                <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
-                                <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
-                            </div>
-                        </div>
-                        <div class="footer-links-col">
-                            <h4 class="footer-col-title">Quick Links</h4>
-                            <ul class="footer-link-list">
-                                <li><a href="index.html">Home</a></li>
-                                <li><a href="about.html">About Us</a></li>
-                                <li><a href="faq.html">FAQ & Help</a></li>
-                                <li><a href="policy.html">Privacy Policy</a></li>
-                                <li><a href="terms&conditions.html">Terms of Service</a></li>
-                            </ul>
-                        </div>
-                        <div class="footer-links-col">
-                            <h4 class="footer-col-title">Categories</h4>
-                            <ul class="footer-link-list">
-                                <li><a href="vegetables.html">Fresh Vegetables</a></li>
-                                <li><a href="fruits.html">Farm Fruits</a></li>
-                                <li><a href="milkproducts.html">A2 Dairy Products</a></li>
-                                <li><a href="honey.html">Raw Forest Honey</a></li>
-                                <li><a href="freshjuice.html">Cold-Pressed Juices</a></li>
-                            </ul>
-                        </div>
-                        <div class="footer-newsletter-col">
-                            <h4 class="footer-col-title">Stay Connected</h4>
-                            <p class="newsletter-sub">Subscribe to get secret weekly discount vouchers & fresh harvest
-                                updates.</p>
-                            <form class="newsletter-form"
-                                onsubmit="event.preventDefault(); showToast('Subscribed successfully!', 'success');">
-                                <input type="email" placeholder="Enter your email" required class="newsletter-input">
-                                <button type="submit" class="newsletter-btn"><i
-                                        class="fa-solid fa-arrow-right"></i></button>
-                            </form>
-                        </div>
-                    </div>
-                    <div class="footer-bottom-bar">
-                        <p>&copy; 2026 Pasugarram Private Limited. All rights reserved.</p>
-                        <p>Harvested with love for healthy living.</p>
-                    </div>
-                </footer>
-
             </div>
-        </main>
-    </div>
+        </section>
+
+        <!-- Products Section (Menu-Style Horizontal White Cards) -->
+        <section class="products-editorial" id="products-section">
+            <div class="site-container">
+                <div class="section-center-head">
+                    <span class="eyebrow-script">
+                        Fresh &amp; Organic
+                        <svg class="leaf-flourish" viewBox="0 0 28 16" fill="none" stroke="currentColor"
+                            stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+                            <path d="M2 13C8 6 16 4 26 4" />
+                            <path d="M12 7C14 3 18 2 21 3" />
+                        </svg>
+                    </span>
+                    <h2 class="section-serif-title">Our Fresh Organic <span class="text-green">Harvest</span></h2>
+                    <p class="section-lead-text">
+                        Hand-picked daily from our partner farms — pure dairy, leafy greens, seasonal fruits, wild
+                        honey, and refreshing cold-pressed juices.
+                    </p>
+                </div>
+
+                <!-- Filter Tabs & Live Search Toolbar -->
+                <div class="products-toolbar">
+                    <div class="filter-pills-group products-filter-tabs" role="tablist" aria-label="Filter Products">
+                        <button class="filter-tab active" data-filter="all" type="button">All</button>
+                        <button class="filter-tab" data-filter="vegetables" type="button">Vegetables</button>
+                        <button class="filter-tab" data-filter="milk" type="button">Dairy</button>
+                        <button class="filter-tab" data-filter="fruits" type="button">Fruits</button>
+                        <button class="filter-tab" data-filter="honey" type="button">Honey</button>
+                        <button class="filter-tab" data-filter="juice" type="button">Juices</button>
+                    </div>
+
+                    <div class="inline-search-box">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" id="globalSearchInput" placeholder="Search fresh groceries & dairy..."
+                            autocomplete="off" aria-label="Search products">
+                        <button class="search-clear-btn" id="searchClearBtn" type="button" style="display: none;"
+                            aria-label="Clear search">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <span class="active-filter-badge" id="activeFilterBadge"
+                    style="display: none; margin-bottom: 18px; background: var(--green-tint); color: var(--green-primary); padding: 5px 14px; border-radius: 999px; font-size: 12px; font-weight: 700;"></span>
+
+                <!-- 3-Column Horizontal Product Cards Grid -->
+                <div class="menu-products-grid" id="productsGridContainer">
+
+                    <!-- Product 1: A2 Milk -->
+                    <article class="product-item-card menu-card" data-product-id="m_a2" data-category="milk">
+                        <div class="menu-card-thumb">
+                            <img src="./milk/milk.jpg" alt="A2 Organic Cow Milk">
+                            <span class="menu-card-rating"><i class="fa-solid fa-star"></i> 4.9</span>
+                        </div>
+                        <div class="menu-card-body">
+                            <div>
+                                <h3 class="menu-card-title product-title">A2 Organic Cow Milk</h3>
+                                <p class="menu-card-meta">Grass-fed native cow milk, delivered fresh daily.</p>
+                            </div>
+                            <div>
+                                <div class="menu-card-price">₹85 <small>/ 1L</small></div>
+                                <button class="btn-card-order" type="button"
+                                    onclick="addToCartItem('m_a2', 'A2 Organic Cow Milk', 85, '1L', './milk/milk.jpg')">
+                                    Order Now
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Product 2: English Spinach -->
+                    <article class="product-item-card menu-card" data-product-id="v_spinach" data-category="vegetables">
+                        <div class="menu-card-thumb thumb-contain">
+                            <img src="./vegge/salad-leaf.png" alt="Fresh English Spinach">
+                            <span class="menu-card-rating"><i class="fa-solid fa-star"></i> 4.9</span>
+                        </div>
+                        <div class="menu-card-body">
+                            <div>
+                                <h3 class="menu-card-title product-title">Fresh English Spinach</h3>
+                                <p class="menu-card-meta">Crisp iron-rich greens, harvested before dawn.</p>
+                            </div>
+                            <div>
+                                <div class="menu-card-price">₹45 <small>/ 200g</small></div>
+                                <button class="btn-card-order" type="button"
+                                    onclick="addToCartItem('v_spinach', 'Fresh English Spinach', 45, '200g', './vegge/salad-leaf.png')">
+                                    Order Now
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Product 3: Organic Eggs -->
+                    <article class="product-item-card menu-card" data-product-id="f_eggs" data-category="fruits">
+                        <div class="menu-card-thumb">
+                            <img src="./images/cat_fruits_eggs.jpg" alt="Farm-Fresh Organic Eggs">
+                            <span class="menu-card-rating"><i class="fa-solid fa-star"></i> 4.8</span>
+                        </div>
+                        <div class="menu-card-body">
+                            <div>
+                                <h3 class="menu-card-title product-title">Farm-Fresh Organic Eggs</h3>
+                                <p class="menu-card-meta">Free-range country brown eggs, naturally rich.</p>
+                            </div>
+                            <div>
+                                <div class="menu-card-price">₹110 <small>/ 6 Pack</small></div>
+                                <button class="btn-card-order" type="button"
+                                    onclick="addToCartItem('f_eggs', 'Farm-Fresh Organic Eggs', 110, '6 Pack', './images/cat_fruits_eggs.jpg')">
+                                    Order Now
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Product 4: Farm Fresh Tomatoes -->
+                    <article class="product-item-card menu-card" data-product-id="v_tomato" data-category="vegetables">
+                        <div class="menu-card-thumb thumb-contain">
+                            <img src="./images/c3.png" alt="Farm Fresh Tomatoes">
+                            <span class="menu-card-rating"><i class="fa-solid fa-star"></i> 4.7</span>
+                        </div>
+                        <div class="menu-card-body">
+                            <div>
+                                <h3 class="menu-card-title product-title">Farm Fresh Tomatoes</h3>
+                                <p class="menu-card-meta">Vine-ripened heirloom tomatoes, zero pesticides.</p>
+                            </div>
+                            <div>
+                                <div class="menu-card-price">₹30 <small>/ 500g</small></div>
+                                <button class="btn-card-order" type="button"
+                                    onclick="addToCartItem('v_tomato', 'Farm Fresh Tomatoes', 30, '500g', './images/c3.png')">
+                                    Order Now
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Product 5: Organic Bananas -->
+                    <article class="product-item-card menu-card" data-product-id="f_banana" data-category="fruits">
+                        <div class="menu-card-thumb thumb-contain">
+                            <img src="./fruits/banana.png" alt="Organic Bananas">
+                            <span class="menu-card-rating"><i class="fa-solid fa-star"></i> 4.8</span>
+                        </div>
+                        <div class="menu-card-body">
+                            <div>
+                                <h3 class="menu-card-title product-title">Organic Bananas</h3>
+                                <p class="menu-card-meta">Naturally ripened sweet bananas, potassium-rich.</p>
+                            </div>
+                            <div>
+                                <div class="menu-card-price">₹40 <small>/ 1 Bunch</small></div>
+                                <button class="btn-card-order" type="button"
+                                    onclick="addToCartItem('f_banana', 'Organic Bananas', 40, '1 Bunch', './fruits/banana.png')">
+                                    Order Now
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Product 6: Wild Mountain Honey -->
+                    <article class="product-item-card menu-card" data-product-id="h_wild" data-category="honey">
+                        <div class="menu-card-thumb">
+                            <img src="./honey/wildflower.jpg" alt="Wild Forest Raw Honey">
+                            <span class="menu-card-rating"><i class="fa-solid fa-star"></i> 4.9</span>
+                        </div>
+                        <div class="menu-card-body">
+                            <div>
+                                <h3 class="menu-card-title product-title">Wild Forest Raw Honey</h3>
+                                <p class="menu-card-meta">Unfiltered raw honey from the Nilgiri hills.</p>
+                            </div>
+                            <div>
+                                <div class="menu-card-price">₹420 <small>/ 500g</small></div>
+                                <button class="btn-card-order" type="button"
+                                    onclick="addToCartItem('h_wild', 'Wild Forest Raw Honey', 420, '500g', './honey/wildflower.jpg')">
+                                    Order Now
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Product 7: Cold-Pressed Orange Juice -->
+                    <article class="product-item-card menu-card" data-product-id="j_orange" data-category="juice">
+                        <div class="menu-card-thumb thumb-contain">
+                            <img src="./images/juice.png" alt="Cold-Pressed Orange Juice">
+                            <span class="menu-card-rating"><i class="fa-solid fa-star"></i> 4.8</span>
+                        </div>
+                        <div class="menu-card-body">
+                            <div>
+                                <h3 class="menu-card-title product-title">Cold-Pressed Orange Juice</h3>
+                                <p class="menu-card-meta">100% pure orchard oranges, no added sugar.</p>
+                            </div>
+                            <div>
+                                <div class="menu-card-price">₹60 <small>/ 500ml</small></div>
+                                <button class="btn-card-order" type="button"
+                                    onclick="addToCartItem('j_orange', 'Cold-Pressed Orange Juice', 60, '500ml', './images/juice.png')">
+                                    Order Now
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Product 8: Fresh Farm Broccoli -->
+                    <article class="product-item-card menu-card" data-product-id="v_broccoli"
+                        data-category="vegetables">
+                        <div class="menu-card-thumb thumb-contain">
+                            <img src="./vegge/broccoli.png" alt="Fresh Farm Broccoli">
+                            <span class="menu-card-rating"><i class="fa-solid fa-star"></i> 4.7</span>
+                        </div>
+                        <div class="menu-card-body">
+                            <div>
+                                <h3 class="menu-card-title product-title">Fresh Farm Broccoli</h3>
+                                <p class="menu-card-meta">Vibrant tender florets grown without chemicals.</p>
+                            </div>
+                            <div>
+                                <div class="menu-card-price">₹80 <small>/ 500g</small></div>
+                                <button class="btn-card-order" type="button"
+                                    onclick="addToCartItem('v_broccoli', 'Fresh Farm Broccoli', 80, '500g', './vegge/broccoli.png')">
+                                    Order Now
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Product 9: Pure A2 Bilona Ghee (from catalog data/products.json) -->
+                    <article class="product-item-card menu-card" data-product-id="m3" data-category="milk">
+                        <div class="menu-card-thumb">
+                            <img src="./milk/ghee.jpg" alt="Pure A2 Cow Ghee">
+                            <span class="menu-card-rating"><i class="fa-solid fa-star"></i> 4.9</span>
+                        </div>
+                        <div class="menu-card-body">
+                            <div>
+                                <h3 class="menu-card-title product-title">Pure A2 Cow Ghee</h3>
+                                <p class="menu-card-meta">Traditionally bilona-churned aromatic farm ghee.</p>
+                            </div>
+                            <div>
+                                <div class="menu-card-price">₹600 <small>/ 500ml</small></div>
+                                <button class="btn-card-order" type="button"
+                                    onclick="addToCartItem('m3', 'Pure A2 Cow Ghee', 600, '500ml', './milk/ghee.jpg')">
+                                    Order Now
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="products-footer-cta">
+                    <a href="vegetables.html" class="btn-outline-pill">
+                        View Full Catalog <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Testimonials -->
+        <section class="testimonials-section" id="testimonials-section">
+            <div class="site-container">
+                <div class="section-center-head">
+                    <span class="eyebrow-script" style="font-size: 22px;">Happy Homes</span>
+                    <h2 class="section-serif-title">What Our Customers Say</h2>
+                </div>
+
+                <div class="testimonials-grid" id="testimonialsGrid">
+                    <article class="testimonial-card">
+                        <div class="testimonial-avatar">PR</div>
+                        <div class="testimonial-stars" aria-label="5 out of 5 stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-quote">
+                            “The A2 organic milk arrives before 6:30 AM every morning and tastes just like the fresh
+                            milk from our village farm. My kids love the natural sweetness!”
+                        </p>
+                        <h3 class="testimonial-author">Priya Raman</h3>
+                        <span class="testimonial-city">R.A. Puram, Chennai</span>
+                    </article>
+
+                    <article class="testimonial-card featured">
+                        <div class="testimonial-avatar av-sage">AK</div>
+                        <div class="testimonial-stars" aria-label="5 out of 5 stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-quote">
+                            “Crisp English spinach, heirloom tomatoes, and fresh broccoli stay vibrant in the fridge for
+                            days. Zero chemical residue and wonderful eco-friendly packing.”
+                        </p>
+                        <h3 class="testimonial-author">Arjun Karthik</h3>
+                        <span class="testimonial-city">Thiruvanmiyur, Chennai</span>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <div class="testimonial-avatar av-amber">MD</div>
+                        <div class="testimonial-stars" aria-label="5 out of 5 stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-quote">
+                            “Their wild forest honey and bilona ghee are staples in our kitchen now. Knowing our order
+                            directly supports Tamil Nadu organic farmers makes it even better.”
+                        </p>
+                        <h3 class="testimonial-author">Meenakshi Devi</h3>
+                        <span class="testimonial-city">Coimbatore</span>
+                    </article>
+                </div>
+
+                <div class="slider-dots-row" id="testimonialDots" aria-label="Highlight testimonial">
+                    <button class="dot-pill" type="button" data-index="0" aria-label="Testimonial 1"></button>
+                    <button class="dot-pill active" type="button" data-index="1" aria-label="Testimonial 2"></button>
+                    <button class="dot-pill" type="button" data-index="2" aria-label="Testimonial 3"></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Partner Farmers Section (Matching Chefs Showcase Layout) -->
+        <section class="farmers-section" id="farmers-section">
+            <div class="site-container">
+                <div class="section-center-head">
+                    <span class="eyebrow-script" style="font-size: 22px;">From Soil To Table</span>
+                    <h2 class="section-serif-title">Meet Our Partner Farmers</h2>
+                    <p class="section-lead-text">
+                        Behind every Pasugarram basket are dedicated growers across South India practicing natural,
+                        regenerative farming.
+                    </p>
+                </div>
+
+                <div class="farmers-grid">
+                    <article class="farmer-card">
+                        <div class="farmer-photo-wrap">
+                            <img src="./images/farming.jpg" alt="R. Muthukumar, Heirloom Vegetable Grower">
+                        </div>
+                        <div class="farmer-info-body">
+                            <h3 class="farmer-name">R. Muthukumar</h3>
+                            <p class="farmer-role">Heirloom Vegetable Farmer</p>
+                            <p class="farmer-region">Kanchipuram Organic Collective</p>
+                            <div class="farmer-social-row">
+                                <a href="about.html" aria-label="Learn more"><i class="fa-solid fa-leaf"></i></a>
+                                <a href="vegetables.html" aria-label="Shop vegetables"><i
+                                        class="fa-solid fa-basket-shopping"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="farmer-card">
+                        <div class="farmer-photo-wrap">
+                            <img src="./images/organic2.jpg" alt="Lakshmi Narayanan, Organic Seedling & Herb Grower">
+                        </div>
+                        <div class="farmer-info-body">
+                            <h3 class="farmer-name">Lakshmi Narayanan</h3>
+                            <p class="farmer-role">Greens &amp; Herb Specialist</p>
+                            <p class="farmer-region">Nilgiri Foothill Farms</p>
+                            <div class="farmer-social-row">
+                                <a href="about.html" aria-label="Learn more"><i class="fa-solid fa-leaf"></i></a>
+                                <a href="honey.html" aria-label="Shop honey"><i
+                                        class="fa-solid fa-basket-shopping"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="farmer-card">
+                        <div class="farmer-photo-wrap">
+                            <img src="./images/organic3.jpg" alt="Green Valley Polyhouse & A2 Dairy Collective">
+                        </div>
+                        <div class="farmer-info-body">
+                            <h3 class="farmer-name">Green Valley Collective</h3>
+                            <p class="farmer-role">Polyhouse &amp; A2 Dairy Steward</p>
+                            <p class="farmer-region">Coimbatore Partner Farms</p>
+                            <div class="farmer-social-row">
+                                <a href="about.html" aria-label="Learn more"><i class="fa-solid fa-leaf"></i></a>
+                                <a href="milkproducts.html" aria-label="Shop dairy"><i
+                                        class="fa-solid fa-basket-shopping"></i></a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter CTA Banner -->
+        <section class="newsletter-cta-section">
+            <div class="site-container">
+                <div class="newsletter-banner-card">
+                    <div class="newsletter-banner-inner">
+                        <h2 class="newsletter-banner-title">Stay Updated</h2>
+                        <p class="newsletter-banner-desc">
+                            Subscribe to get secret weekly discount vouchers &amp; fresh morning harvest updates.
+                        </p>
+                        <form class="newsletter-pill-form"
+                            onsubmit="event.preventDefault(); showToast('Subscribed successfully!', 'success'); this.reset();">
+                            <input type="email" placeholder="Enter your email address" required
+                                aria-label="Email address">
+                            <button type="submit" class="newsletter-pill-btn">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Dark Botanical Green Footer -->
+    <footer class="site-footer">
+        <div class="site-container">
+            <div class="site-footer-grid">
+                <div>
+                    <a href="index.html" class="footer-logo-link">
+                        <span class="footer-logo-word">Pasugarram</span>
+                        <svg class="site-brand-leaf" style="color: #9BD4A8;" viewBox="0 0 24 24" fill="currentColor"
+                            aria-hidden="true">
+                            <path
+                                d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8z" />
+                        </svg>
+                    </a>
+                    <p class="footer-about-copy">
+                        Freshly Yours, Farm-to-Table. Premium organic produce, A2 dairy, wild forest honey, and natural
+                        goodness delivered daily to your home.
+                    </p>
+                    <div class="site-footer-socials">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul class="footer-nav-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="faq.html">FAQ &amp; Help</a></li>
+                        <li><a href="policy.html">Privacy Policy</a></li>
+                        <li><a href="terms&conditions.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer-heading">Categories</h3>
+                    <ul class="footer-nav-list">
+                        <li><a href="vegetables.html">Fresh Vegetables</a></li>
+                        <li><a href="fruits.html">Farm Fruits</a></li>
+                        <li><a href="milkproducts.html">A2 Dairy Products</a></li>
+                        <li><a href="honey.html">Raw Forest Honey</a></li>
+                        <li><a href="freshjuice.html">Cold-Pressed Juices</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer-heading">Contact &amp; Delivery</h3>
+                    <ul class="footer-contact-list">
+                        <li><i class="fa-solid fa-location-dot"></i><span>Chennai, 600001 · Coimbatore ·
+                                Bengaluru</span></li>
+                        <li><i class="fa-solid fa-clock"></i><span>Morning Delivery: 6:00 AM – 9:00 AM</span></li>
+                        <li><i class="fa-solid fa-envelope"></i><span>hello@pasugarram.com</span></li>
+                        <li><i class="fa-solid fa-bag-shopping"></i><a href="cart.html"
+                                style="color: #FFFFFF; text-decoration: none;">View Full Cart</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="site-footer-bottom">
+                <p>&copy; 2026 Pasugarram Private Limited. All rights reserved.</p>
+                <p>Harvested with love for healthy living.</p>
+            </div>
+        </div>
+    </footer>
 
     <!-- Quick Slide-Over Cart Drawer -->
     <div class="cart-drawer-overlay" id="cartDrawerOverlay"></div>
-    <aside class="cart-drawer" id="cartDrawer">
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Cart Drawer">
         <div class="cart-drawer-header">
             <div class="drawer-title-group">
                 <i class="fa-solid fa-bag-shopping drawer-icon"></i>
                 <h3 class="drawer-title">Your Fresh Basket</h3>
                 <span class="drawer-badge" id="drawerItemCount">3 items</span>
             </div>
-            <button class="cart-drawer-close" id="cartDrawerClose" aria-label="Close Cart">
+            <button class="cart-drawer-close" id="cartDrawerClose" type="button" aria-label="Close Cart">
                 <i class="fa-solid fa-xmark"></i>
             </button>
         </div>
@@ -620,24 +910,26 @@
         <div class="location-modal-card">
             <div class="modal-header">
                 <h3>Select Delivery Location</h3>
-                <button class="modal-close-btn" id="closeLocationModal"><i class="fa-solid fa-xmark"></i></button>
+                <button class="modal-close-btn" id="closeLocationModal" type="button" aria-label="Close">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
             </div>
             <div class="modal-body">
                 <p class="modal-desc">Choose your delivery pin to view fresh available harvest in your area:</p>
                 <div class="location-options-list">
-                    <button class="loc-opt-btn active" data-loc="Chennai, 600001">
+                    <button class="loc-opt-btn active" type="button" data-loc="Chennai, 600001">
                         <i class="fa-solid fa-location-dot"></i> Chennai, 600001 (Central)
                     </button>
-                    <button class="loc-opt-btn" data-loc="Chennai, 600028">
+                    <button class="loc-opt-btn" type="button" data-loc="Chennai, 600028">
                         <i class="fa-solid fa-location-dot"></i> Chennai, 600028 (R.A. Puram)
                     </button>
-                    <button class="loc-opt-btn" data-loc="Chennai, 600041">
+                    <button class="loc-opt-btn" type="button" data-loc="Chennai, 600041">
                         <i class="fa-solid fa-location-dot"></i> Chennai, 600041 (Thiruvanmiyur)
                     </button>
-                    <button class="loc-opt-btn" data-loc="Coimbatore, 641001">
+                    <button class="loc-opt-btn" type="button" data-loc="Coimbatore, 641001">
                         <i class="fa-solid fa-location-dot"></i> Coimbatore, 641001
                     </button>
-                    <button class="loc-opt-btn" data-loc="Bangalore, 560001">
+                    <button class="loc-opt-btn" type="button" data-loc="Bangalore, 560001">
                         <i class="fa-solid fa-location-dot"></i> Bangalore, 560001
                     </button>
                 </div>
@@ -648,19 +940,19 @@
     <!-- Toast Notification Container -->
     <div class="toast-container" id="toastContainer"></div>
 
-    <!-- Mobile Bottom Navigation Bar (App Experience) -->
-    <nav class="mobile-bottom-nav">
+    <!-- Mobile Bottom Navigation Bar -->
+    <nav class="mobile-bottom-nav" aria-label="Mobile Quick Navigation">
         <a href="index.html" class="mobile-nav-item active">
             <i class="fa-solid fa-house"></i>
             <span>Home</span>
         </a>
-        <a href="#categories-section" class="mobile-nav-item" id="mobileCatNav">
+        <a href="#categories-section" class="mobile-nav-item">
             <i class="fa-solid fa-shapes"></i>
             <span>Categories</span>
         </a>
         <a href="javascript:void(0)" class="mobile-nav-item" id="mobileCartTrigger">
             <div class="mobile-cart-badge-wrap">
-                <i class="fa-solid fa-cart-shopping"></i>
+                <i class="fa-solid fa-bag-shopping"></i>
                 <span class="mobile-badge" id="mobileCartBadge">3</span>
             </div>
             <span>Cart</span>
@@ -671,8 +963,9 @@
         </a>
     </nav>
 
-    <!-- Main JavaScript Logic -->
     <script src="script.js"></script>
+    <script src="https://kit.fontawesome.com/YOUR_KIT_CODE.js" crossorigin="anonymous"></script>
+
 </body>
 
 </html>

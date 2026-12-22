@@ -101,20 +101,28 @@
                         preservatives.</p>
                 </div>
 
+                <div class="products-toolbar">
+                    <div class="filter-pills-group products-filter-tabs" role="tablist" aria-label="Filter Products">
+                        <button class="filter-tab" onclick="location.href='spice.html'" type="button">Spices</button>
+                        <button class="filter-tab active" onclick="location.href='Sauce.html'"
+                            type="button">Sauces</button>
+                    </div>
+                </div>
+
                 <div class="products-grid-container">
                     <div class="product-item-card" data-category="sauce">
                         <div class="product-thumb-wrapper">
-                            <img src="./sauce/ketchup.png" alt="Organic Tomato Ketchup" class="product-img"
+                            <img src="./sauce/barbecue-sauce.jpg" alt="Organic Tomato Ketchup" class="product-img"
                                 onerror="this.src='./images/sauce.png'">
                             <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i> 4.8</div>
                         </div>
                         <div class="product-details">
-                            <h4 class="product-title">Jaggery Sweetened Tomato Ketchup</h4>
-                            <span class="product-unit">500g Glass Bottle</span>
+                            <h4 class="product-title">Barbeque Sauce</h4>
+                            <span class="product-unit">200g Glass Bottle</span>
                             <div class="product-footer-row">
-                                <div class="product-price"><span class="currency">₹</span>90</div>
+                                <div class="product-price"><span class="currency">₹</span>250</div>
                                 <button class="add-cart-btn"
-                                    onclick="addToCartItem('sc_ketchup', 'Jaggery Sweetened Tomato Ketchup', 90, '500g', './sauce/ketchup.png')"><i
+                                    onclick="addToCartItem('sc_barbeque', 'Barbeque Sauce', 250, '200g', './sauce/ketchup.png')"><i
                                         class="fa-solid fa-cart-shopping"></i></button>
                             </div>
                         </div>
@@ -122,21 +130,237 @@
 
                     <div class="product-item-card" data-category="sauce">
                         <div class="product-thumb-wrapper">
-                            <img src="./sauce/greenchilli.png" alt="Green Chilli Sauce" class="product-img"
+                            <img src="./sauce/bechamel-sauce.jpg" alt="Bechamel Sauce" class="product-img"
                                 onerror="this.src='./images/sauce.png'">
                             <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i> 4.7</div>
                         </div>
                         <div class="product-details">
-                            <h4 class="product-title">Raw Green Chilli Sauce</h4>
+                            <h4 class="product-title">Bechamel Sauce</h4>
                             <span class="product-unit">300ml Bottle</span>
                             <div class="product-footer-row">
                                 <div class="product-price"><span class="currency">₹</span>70</div>
                                 <button class="add-cart-btn"
-                                    onclick="addToCartItem('sc_chilli', 'Raw Green Chilli Sauce', 70, '300ml', './sauce/greenchilli.png')"><i
+                                    onclick="addToCartItem('sc_bechamel', 'Bechamel Sauce', 70, '300ml', './sauce/greenchilli.png')"><i
                                         class="fa-solid fa-cart-shopping"></i></button>
                             </div>
                         </div>
                     </div>
+
+                    <div class="product-item-card" data-category="sauce">
+                        <div class="product-thumb-wrapper">
+                            <img src="./sauce/caramel-sauce.jpg" alt="Caramel Sauce" class="product-img"
+                                onerror="this.src='./images/sauce.png'">
+                            <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i> 4.7</div>
+                        </div>
+                        <div class="product-details">
+                            <h4 class="product-title">Caramel Sauce</h4>
+                            <span class="product-unit">300ml Bottle</span>
+                            <div class="product-footer-row">
+                                <div class="product-price"><span class="currency">₹</span>70</div>
+                                <button class="add-cart-btn"
+                                    onclick="addToCartItem('sc_caramel', 'Caramel Sauce', 70, '300ml', './sauce/greenchilli.png')"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-item-card" data-category="sauce">
+                        <div class="product-thumb-wrapper">
+                            <img src="./sauce/chocolate-sauce.jpg" alt="Chocolate Sauce" class="product-img"
+                                onerror="this.src='./images/sauce.png'">
+                            <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i> 4.7</div>
+                        </div>
+                        <div class="product-details">
+                            <h4 class="product-title">Chocolate Sauce</h4>
+                            <span class="product-unit">300ml Bottle</span>
+                            <div class="product-footer-row">
+                                <div class="product-price"><span class="currency">₹</span>70</div>
+                                <button class="add-cart-btn"
+                                    onclick="addToCartItem('sc_chocolate', 'Chocolate Sauce', 70, '300ml', './sauce/greenchilli.png')"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-item-card" data-category="sauce">
+                        <div class="product-thumb-wrapper">
+                            <img src="./sauce/demi-glace.jpg" alt="Demi Glace" class="product-img"
+                                onerror="this.src='./images/sauce.png'">
+                            <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i> 4.7</div>
+                        </div>
+                        <div class="product-details">
+                            <h4 class="product-title">Demi Glace</h4>
+                            <span class="product-unit">300ml Bottle</span>
+                            <div class="product-footer-row">
+                                <div class="product-price"><span class="currency">₹</span>70</div>
+                                <button class="add-cart-btn"
+                                    onclick="addToCartItem('sc_demiglace', 'Demi Glace', 70, '300ml', './sauce/greenchilli.png')"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-item-card" data-category="sauce">
+                        <div class="product-thumb-wrapper">
+                            <img src="./sauce/hollandaise-sauce.jpg" alt="Hollandaise Sauce" class="product-img"
+                                onerror="this.src='./images/sauce.png'">
+                            <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i> 4.7</div>
+                        </div>
+                        <div class="product-details">
+                            <h4 class="product-title">Hollandaise Sauce</h4>
+                            <span class="product-unit">300ml Bottle</span>
+                            <div class="product-footer-row">
+                                <div class="product-price"><span class="currency">₹</span>70</div>
+                                <button class="add-cart-btn"
+                                    onclick="addToCartItem('sc_hollandaise', 'Hollandaise Sauce', 70, '300ml', './sauce/greenchilli.png')"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-item-card" data-category="sauce">
+                        <div class="product-thumb-wrapper">
+                            <img src="./sauce/marinara-sauce.jpg" alt="Marinara Sauce" class="product-img"
+                                onerror="this.src='./images/sauce.png'">
+                            <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i> 4.7</div>
+                        </div>
+                        <div class="product-details">
+                            <h4 class="product-title">Marinara Sauce</h4>
+                            <span class="product-unit">300ml Bottle</span>
+                            <div class="product-footer-row">
+                                <div class="product-price"><span class="currency">₹</span>70</div>
+                                <button class="add-cart-btn"
+                                    onclick="addToCartItem('sc_marinara', 'Marinara Sauce', 70, '300ml', './sauce/greenchilli.png')"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-item-card" data-category="sauce">
+                        <div class="product-thumb-wrapper">
+                            <img src="./sauce/mayonnaise-sauce.jpg" alt="Mayonnaise Sauce" class="product-img"
+                                onerror="this.src='./images/sauce.png'">
+                            <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i> 4.7</div>
+                        </div>
+                        <div class="product-details">
+                            <h4 class="product-title">Mayonnaise Sauce</h4>
+                            <span class="product-unit">300ml Bottle</span>
+                            <div class="product-footer-row">
+                                <div class="product-price"><span class="currency">₹</span>70</div>
+                                <button class="add-cart-btn"
+                                    onclick="addToCartItem('sc_mayonnaise', 'Mayonnaise Sauce', 70, '300ml', './sauce/greenchilli.png')"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-item-card" data-category="sauce">
+                        <div class="product-thumb-wrapper">
+                            <img src="./sauce/mustard-sauces.jpg" alt="Mustard Sauces" class="product-img"
+                                onerror="this.src='./images/sauce.png'">
+                            <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i> 4.7</div>
+                        </div>
+                        <div class="product-details">
+                            <h4 class="product-title">Mustard Sauces</h4>
+                            <span class="product-unit">300ml Bottle</span>
+                            <div class="product-footer-row">
+                                <div class="product-price"><span class="currency">₹</span>70</div>
+                                <button class="add-cart-btn"
+                                    onclick="addToCartItem('sc_mustard', 'Mustard Sauce', 70, '300ml', './sauce/greenchilli.png')"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-item-card" data-category="sauce">
+                        <div class="product-thumb-wrapper">
+                            <img src="./sauce/soy-sauce.jpg" alt="Soy Sauce" class="product-img"
+                                onerror="this.src='./images/sauce.png'">
+                            <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i> 4.7</div>
+                        </div>
+                        <div class="product-details">
+                            <h4 class="product-title">Soy Sauce</h4>
+                            <span class="product-unit">300ml Bottle</span>
+                            <div class="product-footer-row">
+                                <div class="product-price"><span class="currency">₹</span>70</div>
+                                <button class="add-cart-btn"
+                                    onclick="addToCartItem('sc_soy', 'Soy Sauce', 70, '300ml', './sauce/greenchilli.png')"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-item-card" data-category="sauce">
+                        <div class="product-thumb-wrapper">
+                            <img src="./sauce/sweet-chili-sauce.jpg" alt="Sweet Chili Sauce" class="product-img"
+                                onerror="this.src='./images/sauce.png'">
+                            <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i> 4.7</div>
+                        </div>
+                        <div class="product-details">
+                            <h4 class="product-title">Sweet Chili Sauce</h4>
+                            <span class="product-unit">300ml Bottle</span>
+                            <div class="product-footer-row">
+                                <div class="product-price"><span class="currency">₹</span>70</div>
+                                <button class="add-cart-btn"
+                                    onclick="addToCartItem('sc_sweet_chili', 'Sweet Chili Sauce', 70, '300ml', './sauce/greenchilli.png')"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-item-card" data-category="sauce">
+                        <div class="product-thumb-wrapper">
+                            <img src="./sauce/taco-sauce.jpg" alt="Taco Sauce" class="product-img"
+                                onerror="this.src='./images/sauce.png'">
+                            <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i> 4.7</div>
+                        </div>
+                        <div class="product-details">
+                            <h4 class="product-title">Taco Sauce</h4>
+                            <span class="product-unit">300ml Bottle</span>
+                            <div class="product-footer-row">
+                                <div class="product-price"><span class="currency">₹</span>70</div>
+                                <button class="add-cart-btn"
+                                    onclick="addToCartItem('sc_taco', 'Taco Sauce', 70, '300ml', './sauce/greenchilli.png')"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-item-card" data-category="sauce">
+                        <div class="product-thumb-wrapper">
+                            <img src="./sauce/tartar-sauce.jpg" alt="Tartar Sauce" class="product-img"
+                                onerror="this.src='./images/sauce.png'">
+                            <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i> 4.7</div>
+                        </div>
+                        <div class="product-details">
+                            <h4 class="product-title">Tartar Sauce</h4>
+                            <span class="product-unit">300ml Bottle</span>
+                            <div class="product-footer-row">
+                                <div class="product-price"><span class="currency">₹</span>70</div>
+                                <button class="add-cart-btn"
+                                    onclick="addToCartItem('sc_tartar', 'Tartar Sauce', 70, '300ml', './sauce/greenchilli.png')"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-item-card" data-category="sauce">
+                        <div class="product-thumb-wrapper">
+                            <img src="./sauce/tomato sauce.jpg" alt="Tomato Sauce" class="product-img"
+                                onerror="this.src='./images/sauce.png'">
+                            <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i> 4.7</div>
+                        </div>
+                        <div class="product-details">
+                            <h4 class="product-title">Tomato Sauce</h4>
+                            <span class="product-unit">300ml Bottle</span>
+                            <div class="product-footer-row">
+                                <div class="product-price"><span class="currency">₹</span>70</div>
+                                <button class="add-cart-btn"
+                                    onclick="addToCartItem('sc_tomato', 'Tomato Sauce', 70, '300ml', './sauce/greenchilli.png')"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
                 </div>
 
                 <footer class="app-footer">

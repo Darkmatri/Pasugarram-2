@@ -101,20 +101,32 @@
                         whole black pepper.</p>
                 </div>
 
+                <!-- Filter Tabs -->
+                <div class="products-toolbar">
+                    <div class="filter-pills-group products-filter-tabs" role="tablist" aria-label="Filter Products">
+                        <button class="filter-tab active" onclick="location.href='spice.html'"
+                            type="button">Spices</button>
+                        <button class="filter-tab" onclick="location.href='Sauce.html'" type="button">Sauces</button>
+                    </div>
+                </div>
+
+                <span class="active-filter-badge" id="activeFilterBadge"
+                    style="display: none; margin-bottom: 18px; background: var(--green-tint); color: var(--green-primary); padding: 5px 14px; border-radius: 999px; font-size: 12px; font-weight: 700;"></span>
+
                 <div class="products-grid-container">
                     <div class="product-item-card" data-category="spices">
                         <div class="product-thumb-wrapper">
-                            <img src="./spice/turmeric.png" alt="High Curcumin Turmeric" class="product-img"
+                            <img src="./spice/Black_Pepper_Grains.jpg" alt="Black Pepper Grains" class="product-img"
                                 onerror="this.src='./images/spices.png'">
                             <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i> 4.9</div>
                         </div>
                         <div class="product-details">
-                            <h4 class="product-title">Salem High-Curcumin Turmeric</h4>
-                            <span class="product-unit">250g Pouch</span>
+                            <h4 class="product-title">Black Pepper Grains</h4>
+                            <span class="product-unit">100g Pouch</span>
                             <div class="product-footer-row">
                                 <div class="product-price"><span class="currency">₹</span>80</div>
                                 <button class="add-cart-btn"
-                                    onclick="addToCartItem('s_turmeric', 'Salem High-Curcumin Turmeric', 80, '250g', './spice/turmeric.png')"><i
+                                    onclick="addToCartItem('s_turmeric', 'Black Pepper Grains', 80, '100g', './spice/Black_Pepper_Grains.jpg')"><i
                                         class="fa-solid fa-cart-shopping"></i></button>
                             </div>
                         </div>
@@ -122,17 +134,17 @@
 
                     <div class="product-item-card" data-category="spices">
                         <div class="product-thumb-wrapper">
-                            <img src="./spice/cardamom.png" alt="Green Cardamom" class="product-img"
+                            <img src="./spice/bay leaf.jpg" alt="bay leaf" class="product-img"
                                 onerror="this.src='./images/spices.png'">
                             <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i> 4.9</div>
                         </div>
                         <div class="product-details">
-                            <h4 class="product-title">Coorg Green Cardamom</h4>
-                            <span class="product-unit">100g Pouch</span>
+                            <h4 class="product-title">bay leaf</h4>
+                            <span class="product-unit">50g Pack</span>
                             <div class="product-footer-row">
-                                <div class="product-price"><span class="currency">₹</span>300</div>
+                                <div class="product-price"><span class="currency">₹</span>120</div>
                                 <button class="add-cart-btn"
-                                    onclick="addToCartItem('s_cardamom', 'Coorg Green Cardamom', 300, '100g', './spice/cardamom.png')"><i
+                                    onclick="addToCartItem('s_cardamom', 'bay leaf', 120, '50g', './spice/bay leaf.jpg')"><i
                                         class="fa-solid fa-cart-shopping"></i></button>
                             </div>
                         </div>
@@ -140,27 +152,352 @@
 
                     <div class="product-item-card" data-category="spices">
                         <div class="product-thumb-wrapper">
-                            <img src="./spice/cinnamon.png" alt="Ceylon Cinnamon" class="product-img"
+                            <img src="./spice/BlackCardamom.jpg" alt="Black Cardamom" class="product-img"
                                 onerror="this.src='./images/spices.png'">
                             <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i> 4.8</div>
                         </div>
                         <div class="product-details">
-                            <h4 class="product-title">Ceylon True Cinnamon Sticks</h4>
+                            <h4 class="product-title">Black Cardamom</h4>
                             <span class="product-unit">100g Pack</span>
                             <div class="product-footer-row">
                                 <div class="product-price"><span class="currency">₹</span>120</div>
                                 <button class="add-cart-btn"
-                                    onclick="addToCartItem('s_cinnamon', 'Ceylon True Cinnamon Sticks', 120, '100g', './spice/cinnamon.png')"><i
+                                    onclick="addToCartItem('s_cardamom', 'Black Cardamom', 120, '100g', './spice/BlackCardamom.jpg')"><i
                                         class="fa-solid fa-cart-shopping"></i></button>
                             </div>
                         </div>
                     </div>
+
+                    <div class="product-item-card" data-category="spices">
+                        <div class="product-thumb-wrapper">
+                            <img src="./spice/BrownMustardSeed.jpg" alt="Brown Mustard Seed" class="product-img"
+                                onerror="this.src='./images/spices.png'">
+                            <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i> 4.9</div>
+                        </div>
+                        <div class="product-details">
+                            <h4 class="product-title">Brown Mustard Seed</h4>
+                            <span class="product-unit">250g Pouch</span>
+                            <div class="product-footer-row">
+                                <div class="product-price"><span class="currency">₹</span>80</div>
+                                <button class="add-cart-btn"
+                                    onclick="addToCartItem('s_mustard', 'Brown Mustard Seed', 80, '250g', './spice/turmeric.png')"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-item-card" data-category="spices">
+                        <div class="product-thumb-wrapper">
+                            <img src="./spice/caraway seed.jpg" alt="caraway seed" class="product-img"
+                                onerror="this.src='./images/spices.png'">
+                            <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i> 4.9
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <h4 class="product-title">caraway seed</h4>
+                            <span class="product-unit">250g Pouch</span>
+                            <div class="product-footer-row">
+                                <div class="product-price"><span class="currency">₹</span>80</div>
+                                <button class="add-cart-btn"
+                                    onclick="addToCartItem('s_caraway', 'caraway seed', 80, '250g', './spice/turmeric.png')"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-item-card" data-category="spices">
+                        <div class="product-thumb-wrapper">
+                            <img src="./spice/Cardamone.jpg" alt="Cardamone" class="product-img"
+                                onerror="this.src='./images/spices.png'">
+                            <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i> 4.9
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <h4 class="product-title">Cardamone</h4>
+                            <span class="product-unit">50g Pouch</span>
+                            <div class="product-footer-row">
+                                <div class="product-price"><span class="currency">₹</span>80</div>
+                                <button class="add-cart-btn"
+                                    onclick="addToCartItem('s_Cardamone', 'Cardamone', 80, '250g', './spice/turmeric.png')"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-item-card" data-category="spices">
+                        <div class="product-thumb-wrapper">
+                            <img src="./spice/Celery_seed.jpg" alt="Celery seed" class="product-img"
+                                onerror="this.src='./images/spices.png'">
+                            <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i>
+                                4.9</div>
+                        </div>
+                        <div class="product-details">
+                            <h4 class="product-title">Celery seed</h4>
+                            <span class="product-unit">200g Pouch</span>
+                            <div class="product-footer-row">
+                                <div class="product-price"><span class="currency">₹</span>80</div>
+                                <button class="add-cart-btn"
+                                    onclick="addToCartItem('s_celery seed', 'Celery seed', 80, '250g', './spice/turmeric.png')"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-item-card" data-category="spices">
+                        <div class="product-thumb-wrapper">
+                            <img src="./spice/ClovesDried.jpg" alt="ClovesDried" class="product-img"
+                                onerror="this.src='./images/spices.png'">
+                            <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i> 4.9</div>
+                        </div>
+                        <div class="product-details">
+                            <h4 class="product-title">ClovesDried</h4>
+                            <span class="product-unit">250g Pouch</span>
+                            <div class="product-footer-row">
+                                <div class="product-price"><span class="currency">₹</span>80</div>
+                                <button class="add-cart-btn"
+                                    onclick="addToCartItem('s_cloves', 'ClovesDried', 80, '250g', './spice/turmeric.png')"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-item-card" data-category="spices">
+                        <div class="product-thumb-wrapper">
+                            <img src="./spice/Coriander.png" alt="Coriander" class="product-img"
+                                onerror="this.src='./images/spices.png'">
+                            <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i> 4.9</div>
+                        </div>
+                        <div class="product-details">
+                            <h4 class="product-title">Coriander</h4>
+                            <span class="product-unit">250g Pouch</span>
+                            <div class="product-footer-row">
+                                <div class="product-price"><span class="currency">₹</span>80
+                                </div>
+                                <button class="add-cart-btn"
+                                    onclick="addToCartItem('s_coriander', 'Coriander', 80, '250g', './spice/turmeric.png')"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-item-card" data-category="spices">
+                        <div class="product-thumb-wrapper">
+                            <img src="./spice/curry_leaves.jpg" alt="curry_leaves" class="product-img"
+                                onerror="this.src='./images/spices.png'">
+                            <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i> 4.9</div>
+                        </div>
+                        <div class="product-details">
+                            <h4 class="product-title">Curry Leaves</h4>
+                            <span class="product-unit">200g bunch</span>
+                            <div class="product-footer-row">
+                                <div class="product-price"><span class="currency">₹</span>80
+                                </div>
+                                <button class="add-cart-btn"
+                                    onclick="addToCartItem('s_curry_leaves', 'Curry Leaves', 80, '200g', './spice/turmeric.png')"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-item-card" data-category="spices">
+                        <div class="product-thumb-wrapper">
+                            <img src="./spice/Fennel_seed.jpg" alt="Fennel_seed" class="product-img"
+                                onerror="this.src='./images/spices.png'">
+                            <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i> 4.9</div>
+                        </div>
+                        <div class="product-details">
+                            <h4 class="product-title">Fennel_seed</h4>
+                            <span class="product-unit">250g Pouch</span>
+                            <div class="product-footer-row">
+                                <div class="product-price"><span class="currency">₹</span>80</div>
+                                <button class="add-cart-btn"
+                                    onclick="addToCartItem('s_Fennel_seed', 'Fennel_seed', 80, '250g', './spice/turmeric.png')"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-item-card" data-category="spices">
+                        <div class="product-thumb-wrapper">
+                            <img src="./spice/Garam_Masala.jpg" alt="Garam_Masala" class="product-img"
+                                onerror="this.src='./images/spices.png'">
+                            <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i> 4.9
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <h4 class="product-title">Garam Masala</h4>
+                            <span class="product-unit">250g Pouch</span>
+                            <div class="product-footer-row">
+                                <div class="product-price"><span class="currency">₹</span>80</div>
+                                <button class="add-cart-btn"
+                                    onclick="addToCartItem('s_Garam_Masala', 'Garam_Masala', 80, '250g', './spice/turmeric.png')"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-item-card" data-category="spices">
+                        <div class="product-thumb-wrapper">
+                            <img src="./spice/indian gooseberry.jpg" alt="indian gooseberry" class="product-img"
+                                onerror="this.src='./images/spices.png'">
+                            <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i> 4.9
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <h4 class="product-title">indian gooseberry</h4>
+                            <span class="product-unit">250g Pouch</span>
+                            <div class="product-footer-row">
+                                <div class="product-price"><span class="currency">₹</span>80</div>
+                                <button class="add-cart-btn"
+                                    onclick="addToCartItem('s_indian_gooseberry', 'indian_gooseberry', 80, '250g', './spice/turmeric.png')"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-item-card" data-category="spices">
+                        <div class="product-thumb-wrapper">
+                            <img src="./spice/Iran_saffron_threads.jpg" alt="Iran_saffron_threads" class="product-img"
+                                onerror="this.src='./images/spices.png'">
+                            <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i>
+                                4.9</div>
+                        </div>
+                        <div class="product-details">
+                            <h4 class="product-title">Iran_saffron_threads
+                            </h4>
+                            <span class="product-unit">250g Pouch</span>
+                            <div class="product-footer-row">
+                                <div class="product-price"><span class="currency">₹</span>80</div>
+                                <button class="add-cart-btn"
+                                    onclick="addToCartItem('s_Iran_saffron_threads', 'Iran_saffron_threads', 80, '250g', './spice/turmeric.png')"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-item-card" data-category="spices">
+                        <div class="product-thumb-wrapper">
+                            <img src="./spice/long pepper.jpg" alt="long pepper" class="product-img"
+                                onerror="this.src='./images/spices.png'">
+                            <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i>
+                                4.9</div>
+                        </div>
+                        <div class="product-details">
+                            <h4 class="product-title">long pepper</h4>
+                            <span class="product-unit">250g Pouch</span>
+                            <div class="product-footer-row">
+                                <div class="product-price"><span class="currency">₹</span>80
+                                </div>
+                                <button class="add-cart-btn"
+                                    onclick="addToCartItem('s_long_pepper', 'long pepper', 80, '250g', './spice/turmeric.png')"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-item-card" data-category="spices">
+                        <div class="product-thumb-wrapper">
+                            <img src="./spice/star anise.jpg" alt="star anise" class="product-img"
+                                onerror="this.src='./images/spices.png'">
+                            <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i>
+                                4.9</div>
+                        </div>
+                        <div class="product-details">
+                            <h4 class="product-title">star anise
+                            </h4>
+                            <span class="product-unit">250g
+                                Pouch</span>
+                            <div class="product-footer-row">
+                                <div class="product-price"><span class="currency">₹</span>80
+                                </div>
+                                <button class="add-cart-btn"
+                                    onclick="addToCartItem('s_star_anise', 'star anise', 80, '250g', './spice/turmeric.png')"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-item-card" data-category="spices">
+                        <div class="product-thumb-wrapper">
+                            <img src="./spice/Tamarind.jpg" alt="Tamarind" class="product-img"
+                                onerror="this.src='./images/spices.png'">
+                            <div class="product-rating-pill"><i class="fa-solid fa-star star-icon"></i>
+                                4.9</div>
+                        </div>
+                        <div class="product-details">
+                            <h4 class="product-title">Tamarind
+                            </h4>
+                            <span class="product-unit">250g
+                                Pouch</span>
+                            <div class="product-footer-row">
+                                <div class="product-price"><span class="currency">₹</span>80
+                                </div>
+                                <button class="add-cart-btn"
+                                    onclick="addToCartItem('s_Tamarind', 'Tamarind', 80, '250g', './spice/turmeric.png')"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-item-card" data-category="spices">
+                        <div class="product-thumb-wrapper">
+                            <img src="./spice/Turmeric root.jpg" alt="Turmeric root" class="product-img"
+                                onerror="this.src='./images/spices.png'">
+                            <div class="product-rating-pill">
+                                <i class="fa-solid fa-star star-icon"></i>
+                                4.9
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <h4 class="product-title">
+                                Turmeric root</h4>
+                            <span class="product-unit">250g
+                                Pouch</span>
+                            <div class="product-footer-row">
+                                <div class="product-price">
+                                    <span class="currency">₹</span>80
+                                </div>
+                                <button class="add-cart-btn"
+                                    onclick="addToCartItem('s_Turmeric_root', 'Turmeric root', 80, '250g', './spice/turmeric.png')"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-item-card" data-category="spices">
+                        <div class="product-thumb-wrapper">
+                            <img src="./spice/yellow Mustard.png" alt="yellow Mustard" class="product-img"
+                                onerror="this.src='./images/spices.png'">
+                            <div class="product-rating-pill">
+                                <i class="fa-solid fa-star star-icon"></i>
+                                4.9
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <h4 class="product-title">
+                                yellow Mustard</h4>
+                            <span class="product-unit">250g
+                                Pouch</span>
+                            <div class="product-footer-row">
+                                <div class="product-price">
+                                    <span class="currency">₹</span>80
+                                </div>
+                                <button class="add-cart-btn"
+                                    onclick="addToCartItem('s_yellow_Mustard', 'yellow Mustard', 80, '250g', './spice/turmeric.png')"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
                 </div>
 
                 <footer class="app-footer">
                     <div class="footer-bottom-bar">
-                        <p>&copy; 2026 Pasugarram Private Limited. All rights reserved.</p>
-                        <p>Harvested with love for healthy living.</p>
+                        <p>&copy; 2026 Pasugarram
+                            Private Limited. All rights
+                            reserved.</p>
+                        <p>Harvested with love for
+                            healthy living.</p>
                     </div>
                 </footer>
             </div>
