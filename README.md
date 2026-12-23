@@ -1,167 +1,205 @@
-# 🌿 Pasugaaram — The Organic Evolution
+<div align="center">
 
-[![Node.js](https://img.shields.io/badge/Node.js-v18+-green.svg)](https://nodejs.org/)
-[![Express](https://img.shields.io/badge/Express-v4.18-blue.svg)](https://expressjs.com/)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+# 🌿 Pasugarram — Freshly Yours, Farm-to-Table
 
-Pasugaaram is a premium, animated, responsive **full-stack e-commerce web platform** designed to bring 100% pure, farm-fresh organic agricultural produce directly to consumers. Sourced from certified local partner farms, Pasugaaram facilitates a healthy organic lifestyle by offering raw fruits, vegetables, unprocessed honey, A2 dairy, natural spices, bio-fertilizers, and cold-pressed juices.
+**A redesigned, full-stack organic e-commerce platform bridging ethical South Indian partner farms directly with urban households.**
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-2ea44f?style=for-the-badge&logo=github)](https://darkmatri.github.io/Pasugarram-2/)
+[![Node.js](https://img.shields.io/badge/Node.js-v18+-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![Express.js](https://img.shields.io/badge/Express.js-v4.18-000000?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](https://opensource.org/licenses/MIT)
+
+[Explore Live Demo](https://darkmatri.github.io/Pasugarram-2/) · [Features](#-key-features) · [API Docs](#-api-documentation) · [Setup](#-getting-started)
+
+</div>
 
 ---
 
-## 📝 Table of Contents
-- [✨ Key Features](#-key-features)
-- [⚙️ Tech Stack](#️-tech-stack)
-- [📚 Project Architecture](#-project-architecture)
-- [🚀 Quick Start & Installation](#-quick-start--installation)
-- [📡 Backend API Documentation](#-backend-api-documentation)
-- [🖼️ User Interface & Design Aesthetics](#️-user-interface--design-aesthetics)
-- [✍️ Authors & Acknowledgments](#️-authors--acknowledgments)
+## 📖 Overview
+
+**Pasugarram** (*"Freshly Yours, Farm-to-Table"*) is a modern, responsive organic grocery e-commerce web application designed for **100% pesticide-free, farm-direct living**. Harvested before dawn and delivered fresh every morning (6:00 AM – 9:00 AM) across Chennai, Coimbatore, and Bengaluru, the platform connects conscious consumers with certified local partner farms offering native A2 cow dairy, heirloom vegetables, seasonal fruits, wild forest honey, organic staples, and cold-pressed juices.
 
 ---
 
 ## ✨ Key Features
 
-### 🎨 Premium Frontend Experience
-- **Modern Glassmorphic UI**: Clean HSL forest green accents with backdrop blur cards, custom scrollbar, and polished typography.
-- **Micro-Animations**: Hover animations on category flip-cards, animated stats counters, scroll reveal effects, and animated falling leaves on the hero banner.
-- **Dynamic Product Catalogs**: Dynamic search inputs and criteria sorting (by price/rating) for each category.
-- **Reactive Shopping Cart**: Dynamic cart totals, GST calculations, coupon code discount checks, and quantity update controls stored securely in `localStorage`.
-- **Toast Notifications**: Smooth slide-in overlay notifications for cart and auth feedback actions.
+### 🎨 Redesigned Editorial UI & UX
+- **Refined Brand Identity**: Warm cream surfaces paired with deep forest-green accents, editorial serif headings, script wordmark (`Pasugarram`), and crisp card elevation.
+- **Dual Navigation Architecture**:
+  - Clean top navbar on the landing page with location selector (`Chennai, 600001`), live cart counter badge, and quick auth CTAs.
+  - Persistent **app-style sidebar layout** on inner pages (`About`, `Categories`, `Products`, `Orders & Cart`, `Account`, `Help & Support`) featuring a sticky first-order promo card (`Up to 20% OFF`).
+- **Interactive Shop-by-Categories**: Visual category cards covering *Fresh Vegetables*, *Farm-Fresh Dairy*, *Fruits & Eggs*, *Raw Forest Honey*, *Staples & Spices*, and *Beverages*.
+- **Filterable Harvest Catalog**: Category filter pills (`All`, `Vegetables`, `Dairy`, `Fruits`, `Honey`, `Juices`) paired with a live search bar, star ratings, unit pricing, and quick *Order Now* / add-to-cart controls.
+- **Partner Farmer Spotlights**: *"From Soil to Table"* showcase highlighting dedicated growers across South India practicing regenerative farming (e.g., Kanchipuram Organic Collective, Nilgiri Foothill Farms, Coimbatore Partner Farms).
+- **Newsletter & Morning Harvest Alerts**: High-contrast subscription banner for weekly discount vouchers and harvest updates.
+- **Tabbed Authentication Portal**: Minimal, card-based **Sign In / Create Account** switcher with mobile/email login support.
+- **Searchable Help & FAQ Center**: Expandable accordion covering NPOP/PGS-India certification, pesticide lab testing, morning delivery slots, cancellation policies, and A2 milk subscriptions.
 
-### 🔌 Fully-Featured REST Backend
-- **User Authentication**: Secure register and login systems using **bcryptjs** password hashing and **JSON Web Tokens (JWT)** for session validation.
-- **Order Placement Flow**: Checkout address validations with delivery tracking estimates.
-- **Data Persistence**: Local database files for users, orders, and product catalogs.
-
----
-
-## ⚙️ Tech Stack
-
-- **Frontend**: HTML5, Vanilla JavaScript (ES6+), CSS3 (Modern custom variables, grid structures, keyframe animations), Font Awesome v6 Icons.
-- **Backend**: Node.js, Express.js.
-- **Libraries**:
-  - `bcryptjs` — Cryptographic secure password hashing.
-  - `jsonwebtoken` — Authorization session validation.
-  - `uuid` — Distinct unique ID generator.
-  - `cors` — Cross-Origin resource sharing support.
+### 🛒 E-Commerce & Backend Capabilities
+- **Reactive Shopping Cart**: Real-time cart badge updates, GST calculations, coupon validation (`FRESH20` for 20% off first order, `ORGANIC10` for 10% off), and `localStorage` persistence.
+- **Secure REST API & Auth**: Built with **Node.js**, **Express.js**, `bcryptjs` password hashing, and **JWT** session authentication.
+- **End-to-End Checkout**: Address validation, delivery slot confirmation, and order history tracking via JSON persistence (`products.json`, `users.json`, `orders.json`).
 
 ---
 
-## 📚 Project Architecture
+## 🛠️ Tech Stack
 
-```
-├── server.js                   # Node.js Express REST API Entry Point
-├── package.json                # Project dependencies and running scripts
-├── style.css                   # Responsive layout stylesheet & design system
-├── script.js                  # Frontend controllers, cart logic & auth client
+| Layer | Technologies & Libraries |
+| :--- | :--- |
+| **Frontend** | HTML5, CSS3 (Custom Properties, Grid, Flexbox, Keyframe Animations), Vanilla JavaScript (ES6+), Font Awesome v6 |
+| **Backend** | Node.js (v18+), Express.js (v4.18) |
+| **Security & Utils** | `bcryptjs` (Password Hashing), `jsonwebtoken` (JWT Auth), `uuid` (Unique IDs), `cors` |
+| **Data Store** | Local JSON Database (`products.json`, `users.json`, `orders.json`) |
+
+---
+
+## 📂 Project Structure
+
+```text
+Pasugarram-2/
 ├── data/                       # Local JSON database files
-│   ├── products.json           # Farm products catalog
-│   ├── users.json              # Hashed user records
+│   ├── products.json           # Organic product catalog
+│   ├── users.json              # Hashed user accounts
 │   └── orders.json             # Placed order logs
-├── index.html                  # Responsive home page with slides and categories
-├── about.html                  # Story, team timeline and visions
-├── login.html                  # Register & Log In glassmorphism form
-├── cart.html                   # Cart details with totals and coupons
-├── checkout.html               # New Checkout page for order placement
-├── profile.html                # New User profile page and order history logs
-├── faq.html                    # Interactive animated FAQ accordion
-├── policy.html                 # Privacy policy declarations
-├── terms&conditions.html       # Legal policies agreement
-├── images/                     # System assets & banner graphics
-└── screenshot/                 # Interface capture collections
+├── images/                     # Product photography & brand assets
+├── screenshot/                 # UI showcase captures (01.jpg – 12.jpg)
+├── index.html                  # Landing page (Hero, Categories, Harvest Grid, Farmers)
+├── about.html                  # The Organic Evolution story & philosophy
+├── milkproducts.html           # Dedicated Native Cow A2 Dairy aisle
+├── fruits.html                 # Dedicated Fruits & Eggs aisle
+├── login.html                  # Tabbed Sign In / Create Account portal
+├── profile.html                # User account dashboard & order history
+├── cart.html                   # Shopping cart, GST & coupon summary
+├── checkout.html               # Order placement & delivery checkout
+├── faq.html                    # Searchable Help & FAQ accordion
+├── policy.html                 # Privacy policy
+├── terms&conditions.html       # Terms of Service
+├── style.css                   # Editorial design system & responsive styles
+├── script.js                   # Frontend controllers, search/filter & cart logic
+├── server.js                   # Express.js REST API entry point
+└── package.json                # Dependencies & NPM scripts
 ```
 
 ---
 
-## 🚀 Quick Start & Installation
+## 🚀 Getting Started
 
 ### Prerequisites
-- Make sure [Node.js](https://nodejs.org/) (version 18 or higher) is installed on your computer.
+- [Node.js](https://nodejs.org/) (v18 or higher)
 
-### Step 1: Install Dependencies
-Open your command terminal inside the project directory and run:
-```bash
-npm install
-```
+### Installation & Local Run
 
-### Step 2: Start the Web Server
-Launch the server using Node:
-```bash
-npm start
-```
-Alternatively, for development environments with auto-reload features:
-```bash
-npm run dev
-```
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Darkmatri/Pasugarram-2.git
+   cd Pasugarram-2
+   ```
 
-### Step 3: Run the Application
-The console will log the server address:
-```
-╔═══════════════════════════════════════╗
-║   🌿 Pasugaaram Server Running        ║
-║   http://localhost:3000               ║
-║   The Organic Evolution               ║
-╚═══════════════════════════════════════╝
-```
-Open **[http://localhost:3000](http://localhost:3000)** in any modern web browser to explore.
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Start the server**
+   ```bash
+   # Production mode
+   npm start
+
+   # Development mode (auto-reload)
+   npm run dev
+   ```
+
+4. **Open in browser**
+   Visit **`https://github.com/Darkmatri/Pasugarram-2.git`** to explore the application locally.
 
 ---
 
-## 📡 Backend API Documentation
+## 📡 API Documentation
 
-All API communications send and receive `application/json` payload bodies.
+All endpoints accept and return `application/json`. Protected routes require:  
+`Authorization: Bearer <JWT_TOKEN>`
 
-### Authentication Endpoints
-- **POST** `/api/auth/register` — Registers a new user.
-  - Body: `{ "name", "email", "password", "phone" }`
-- **POST** `/api/auth/login` — Authenticates user, returns JWT.
-  - Body: `{ "email", "password" }`
-- **GET** `/api/auth/me` — Fetches current logged-in profile.
-  - Headers: `Authorization: Bearer <JWT_TOKEN>`
+### Authentication
+| Method | Endpoint | Description | Request Body |
+| :--- | :--- | :--- | :--- |
+| `POST` | `/api/auth/register` | Register a new user | `{ name, email, password, phone }` |
+| `POST` | `/api/auth/login` | Authenticate & return JWT | `{ email, password }` |
+| `GET` | `/api/auth/me` | Fetch current user profile *(Auth)* | — |
 
-### Products Catalog Endpoints
-- **GET** `/api/products` — Returns entire catalog.
-- **GET** `/api/products/:category` — Returns items within specific categories (e.g. `fruits`, `vegetables`, `honey`, `milk`, `spices`, `sauce`, `juice`, `fertilizer`).
-- **GET** `/api/product/:id` — Details for a single product.
+### Products
+| Method | Endpoint | Description |
+| :--- | :--- | :--- |
+| `GET` | `/api/products` | Retrieve full organic catalog |
+| `GET` | `/api/products/:category` | Filter by category (`fruits`, `vegetables`, `honey`, `milk`, `spices`, `sauce`, `juice`, `fertilizer`) |
+| `GET` | `/api/product/:id` | Retrieve single product details |
 
-### Order Processing Endpoints
-- **POST** `/api/orders` — Submits a checkout order.
-  - Headers: `Authorization: Bearer <JWT_TOKEN>`
-  - Body: `{ "items", "address", "paymentMethod", "coupon" }`
-- **GET** `/api/orders/my` — Lists all orders placed by the current user.
-  - Headers: `Authorization: Bearer <JWT_TOKEN>`
-
-### Coupon Promotions
-- **POST** `/api/coupon/validate` — Validates coupon codes.
-  - Body: `{ "code" }` (Accepts `ORGANIC10` for 10% off, `FRESH20` for 20% off)
+### Orders & Coupons
+| Method | Endpoint | Description | Request Body |
+| :--- | :--- | :--- | :--- |
+| `POST` | `/api/orders` | Submit a new order *(Auth)* | `{ items, address, paymentMethod, coupon }` |
+| `GET` | `/api/orders/my` | Get current user's order history *(Auth)* | — |
+| `POST` | `/api/coupon/validate` | Validate promo code (`FRESH20`, `ORGANIC10`) | `{ code }` |
 
 ---
 
-## 🖼️ User Interface & Design Aesthetics
+## 🖼️ Interface Gallery
 
-### Flowchart System
+### Landing Page & Hero
 <p align="center">
-  <img width="380" src="./screenshot/Flow chart.jpg" alt="Application Flowchart">
+  <img width="850" src="./screenshot/01.jpg" alt="Pasugarram Hero Section">
 </p>
 
-### Home Page
+### Shop by Categories & Filterable Harvest Grid
 <p align="center">
-  <img width="850" src="./screenshot/1.png" alt="Home Page Preview">
+  <img width="420" src="./screenshot/04.jpg" alt="Shop by Categories">
+  &nbsp;
+  <img width="420" src="./screenshot/12.jpg" alt="Our Fresh Organic Harvest Product Grid">
 </p>
 
-### Login & Register Card
+### Dedicated Dairy Aisle & Partner Farmers
 <p align="center">
-  <img width="380" src="./screenshot/4.png" alt="Log In screen">
-  <img width="380" src="./screenshot/5.png" alt="Register screen">
+  <img width="420" src="./screenshot/08.jpg" alt="Native Cow A2 Dairy Page">
+  &nbsp;
+  <img width="420" src="./screenshot/05.jpg" alt="Meet Our Partner Farmers">
 </p>
+
+### About Us & Help Center (FAQ)
+<p align="center">
+  <img width="420" src="./screenshot/07.jpg" alt="About Us — The Organic Evolution">
+  &nbsp;
+  <img width="420" src="./screenshot/09.jpg" alt="Help & Frequently Asked Questions">
+</p>
+
+### Order & Cart
+<p align="center">
+  <img width="420" src="./screenshot/11.jpg" alt="Cart">
+</p>
+
+### Categories List
+<p>
+  <img width="420" src="./screenshot/12.jpg" alt="Help & Frequently Asked Questions">
+</p>
+
+### Authentication Portal & Footer
+<p align="center">
+  <img width="420" src="./screenshot/02.jpg" alt="Sign In Screen">
+  &nbsp;
+  <img width="420" src="./screenshot/03.jpg" alt="Create Account Screen">
+</p>
+<p align="center">
+  <img width="850" src="./screenshot/06.jpg" alt="Newsletter Banner and Footer">
+</p>
+
 
 ---
 
-## ✍️ Authors & Acknowledgments
+## 👨‍💻 Author & Acknowledgments
 
-- **Lead Developer**: Kannan G
-- **Inspirations**: Special gratitude to the open-source community, Skill-Lync teams, and traditional organic farming cooperatives.
+- **Lead Developer & Designer**: **Kannan G**
+- **Acknowledgments**: Built with inspiration from traditional organic farming cooperatives across South India and the open-source developer community.
 
 ---
 
-*🌿 Eat healthy, live organic. Developed with ❤️ by Pasugaaram Developers.*
+<div align="center">
+  <sub>🌿 Freshly Yours, Farm-to-Table. Harvested with love for healthy living.</sub>
+</div>
