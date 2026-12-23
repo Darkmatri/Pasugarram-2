@@ -146,48 +146,48 @@ All endpoints accept and return `application/json`. Protected routes require:
 
 ### Landing Page & Hero
 <p align="center">
-  <img width="850" src="./screenshot/01.jpg" alt="Pasugarram Hero Section">
+  <img width="850" src="./screenshot/01.png" alt="Pasugarram Hero Section">
 </p>
 
 ### Shop by Categories & Filterable Harvest Grid
 <p align="center">
-  <img width="420" src="./screenshot/04.jpg" alt="Shop by Categories">
+  <img width="420" src="./screenshot/04.png" alt="Shop by Categories">
   &nbsp;
-  <img width="420" src="./screenshot/12.jpg" alt="Our Fresh Organic Harvest Product Grid">
+  <img width="420" src="./screenshot/12.png" alt="Our Fresh Organic Harvest Product Grid">
 </p>
 
 ### Dedicated Dairy Aisle & Partner Farmers
 <p align="center">
-  <img width="420" src="./screenshot/08.jpg" alt="Native Cow A2 Dairy Page">
+  <img width="420" src="./screenshot/08.png" alt="Native Cow A2 Dairy Page">
   &nbsp;
-  <img width="420" src="./screenshot/05.jpg" alt="Meet Our Partner Farmers">
+  <img width="420" src="./screenshot/05.png" alt="Meet Our Partner Farmers">
 </p>
 
 ### About Us & Help Center (FAQ)
 <p align="center">
-  <img width="420" src="./screenshot/07.jpg" alt="About Us — The Organic Evolution">
+  <img width="420" src="./screenshot/07.png" alt="About Us — The Organic Evolution">
   &nbsp;
-  <img width="420" src="./screenshot/09.jpg" alt="Help & Frequently Asked Questions">
+  <img width="420" src="./screenshot/09.png" alt="Help & Frequently Asked Questions">
 </p>
 
 ### Order & Cart
 <p align="center">
-  <img width="420" src="./screenshot/11.jpg" alt="Cart">
+  <img width="420" src="./screenshot/11.png" alt="Cart">
 </p>
 
 ### Categories List
 <p>
-  <img width="420" src="./screenshot/12.jpg" alt="Help & Frequently Asked Questions">
+  <img width="420" src="./screenshot/12.png" alt="Help & Frequently Asked Questions">
 </p>
 
 ### Authentication Portal & Footer
 <p align="center">
-  <img width="420" src="./screenshot/02.jpg" alt="Sign In Screen">
+  <img width="420" src="./screenshot/02.png" alt="Sign In Screen">
   &nbsp;
-  <img width="420" src="./screenshot/03.jpg" alt="Create Account Screen">
+  <img width="420" src="./screenshot/03.png" alt="Create Account Screen">
 </p>
 <p align="center">
-  <img width="850" src="./screenshot/06.jpg" alt="Newsletter Banner and Footer">
+  <img width="850" src="./screenshot/06.png" alt="Newsletter Banner and Footer">
 </p>
 
 
