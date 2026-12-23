@@ -176,7 +176,7 @@ All endpoints accept and return `application/json`. Protected routes require:
 </p>
 
 ### Categories List
-<p>
+<p align="center">
   <img width="420" src="./screenshot/12.png" alt="Help & Frequently Asked Questions">
 </p>
 
